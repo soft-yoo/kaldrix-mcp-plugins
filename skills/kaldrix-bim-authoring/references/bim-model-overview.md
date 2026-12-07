@@ -7,7 +7,7 @@ A project contains independent buildings, each with a stable UUID, name, descrip
 project → building → outline → floors → partitions → room labels; steps: [required order](house-building-workflow-03-required-order.md). Relationships:
 
 - Outline tools own envelope walls; `create_building_floor` creates them and the initial interior. `create_partition` subdivides the interior; rooms (with their outlines) are derived backend output, named with `label_room`.
-- Openings from `add_opening_by_intent` belong to one physical wall; room references only help placement.
+- Openings from `add_openings_by_intent` belong to one physical wall; room references only help placement.
 - `create_roof` works on the highest building floor; its footprint is the effective floor outline, not room divisions; roof heights are floor-local. Default roof and pitch inputs: [required order](house-building-workflow-03-required-order.md).
 - Floors have existing shared floor and ceiling surfaces to configure; never a slab per room. `buildUps` are reusable layered construction definitions referenced by walls and slabs, not buildings or floors.
 - Structures and installations are room- or floor-scoped and added with typed tools.

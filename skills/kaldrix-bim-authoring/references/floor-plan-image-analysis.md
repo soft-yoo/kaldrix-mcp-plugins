@@ -93,7 +93,7 @@ image-analysis DTOs (not active MCP inputs). Then:
 1. Project and stable building metadata, outer-face building outline, floors of that building (overrides only for a
    different drawn footprint).
 2. Internal wall axes once with `create_partition`; name the derived rooms with `label_room`.
-3. Doors and windows on one physical wall each with `add_opening_by_intent`.
+3. Doors and windows on one physical wall each with `add_openings_by_intent`.
 4. Configure the existing shared floor and ceiling surfaces; no slab per room.
 5. Compare with the source via `validate_floor_geometry`, `validate_project_geometry` and `render_floor_svg`; keep
    the reference image beside the BIM preview when the client supports it.

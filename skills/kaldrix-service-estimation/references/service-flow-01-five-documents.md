@@ -18,8 +18,7 @@
 5. `EstimationItem` — one frozen estimate line with its own quantity, unit, price, VAT and totals, so later
    catalog changes do not rewrite an existing estimate.
 
-Mongo collection names remain unchanged for storage compatibility. Supplier and marketplace semantics are
-not part of this flow.
+Mongo collection names remain unchanged for storage compatibility.
 
 If MCP resources are unavailable, call `describe_kaldrix_mcp` with a `resourceUri` from its input schema,
 e.g. `kaldrix://estimation/quantity-rules`, `kaldrix://estimation/catalog-categories` or

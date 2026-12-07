@@ -37,7 +37,8 @@ returns the next one.
 
 ## Placing models
 
-`place_graphic_model` puts a `MODEL_3D` on a floor: `x`, `y` in plan metres (same plan as `get_floor_detail` and
+`place_graphic_models` puts 1–50 `MODEL_3D` placements (one model = a one-item list) on floors in one write;
+each item has `floorId`, `assetId`, `x`, `y` in plan metres (same plan as `get_floor_detail` and
 `render_floor_svg`); `elevation` above floor base, 0 to floor height (default 0); `rotationDegrees` about the
 vertical axis; `scale` 0.01–50 (default 1); `idempotencyKey` reused with identical input after an uncertain response
 returns the first placement, never a second.

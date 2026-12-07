@@ -59,7 +59,7 @@ Outline workflow: project → stable building → outer outline → building flo
 4. `create_building_floor` with that building UUID and absolute elevation in project metres.
 5. From `get_floor_detail` read wall `axis` points and `envelopeEdgeIndex` (0 is valid). `create_partition` axes entirely within the outline (outer wall face), connected to existing axes; outside paths are rejected, not clipped. T/cross joints are valid. Name derived rooms with `label_room`.
 6. `set_floor_surface_usage` for existing shared floor/ceiling surfaces.
-7. `add_opening_by_intent` on physical walls.
+7. `add_openings_by_intent` on physical walls.
 8. `create_roof` on the building's highest floor (`roof: {}` = app default; `roofType`, `pitchDegrees` etc. override).
 9. Structures and installations via typed tools. With INSTALLATION_DESIGN: `plan_floor_installations` at the reviewed floor version, needed trades, SOURCE → POINTS → CONNECT; points or room presets (INSTALLATIONS); preview `suggest_installation_circuits` before `apply_installation_circuit_suggestions`, or `create_installation_circuit` for a deliberate manual route. Re-read the plan after saving.
 10. `validate_project_geometry` for the project; `render_floor_svg` per floor.

@@ -23,9 +23,10 @@ Review changes with the user before setting `confirm=true`.
 - Saved viewpoints and texture removal: `graphics.write` and `graphics.delete`.
 - Batches: labels need `projects.delete` and confirmation, wall/slab updates confirmation, add-only batches only
   write access ([batch example](references/geometry-batch-example.md)).
-- Geometry validation returns `availableActions[].nextTools` with an individually exposed `execute_*_action` tool per
-  action kind. Use that exact tool, action ID and model version; every such repair needs `projects.write`,
-  `projects.delete` and user confirmation. The old `execute_floor_geometry_action` is unavailable.
+- Geometry validation returns `availableActions[].nextTools` with the tool that executes each action and
+  `toolArguments` with its arguments: `actionId` for an `execute_*_action` tool, or target IDs for a plain removal or
+  roof-fit tool. Send the action's `modelVersion` as `expectedModelVersion`; every such repair needs `projects.delete`
+  and user confirmation. There is no generic action executor.
 
 ## Choose the reference
 

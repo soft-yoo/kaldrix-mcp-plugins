@@ -17,7 +17,7 @@ the library.
 | Add or reshape water and ground areas | `save_scenery_areas` |
 | Rename, describe or mark the company default | `update_scenery` |
 | Try a variant without touching the original | `create_scenery` with `copyFromSceneryId` |
-| Change the plot or clear zone size | `generate_scenery` with `sceneryId` and the new sizes |
+| Change the plot or clear zone size | `generate_scenery` with `sceneryId`, the new sizes and `confirm=true` after the user agreed (it replaces generated, unlocked objects) |
 | Move, rotate, scale or lock objects | `save_scenery_objects` with object `id`s |
 | Remove chosen objects and areas or clear many | `remove_scenery_objects` |
 | Choose what a project shows and where it stands | `set_project_scenery` |

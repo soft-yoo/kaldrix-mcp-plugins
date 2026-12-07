@@ -9,7 +9,7 @@ Prefer `create_quick_house` for a new house. For a custom model use the relevant
 5. `get_floor_detail`: the floor outline is the outer wall faces; each wall summary has exact `axis` points and `envelopeEdgeIndex`.
 6. `create_partition` once per physical internal wall axis, connected to existing axes, every segment within the floor outline.
 7. Inspect generated rooms; describe them with `label_room`.
-8. `add_opening_by_intent` for windows, doors and cut-outs.
+8. `add_openings_by_intent` for windows, doors and cut-outs.
 9. `create_roof` on that building's highest floor.
 
 No independent room polygons or duplicate shared walls. Edit an envelope through its outline. Send the reviewed `modelVersion` as `expectedModelVersion` to physical writes; re-read after intervening edits.

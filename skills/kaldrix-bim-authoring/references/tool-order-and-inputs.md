@@ -30,7 +30,7 @@ Tool descriptions say what each tool does; this page says where inputs come from
 - Roofs via `create_roof`; roof windows, chimneys, stairwells via `add_slab_opening`; their ids for
   `update_slab_opening` / `remove_slab_openings` from `list_elements` kind SLAB_OPENING. Exclude managed FLOOR/CEILING
   surfaces with `set_floor_surface_usage`; a roof slab goes only with its roof via `remove_roof`.
-- Opening styles and ranges per type: `get_opening_catalog` (for `add_opening_by_intent`, `update_opening`). Single
+- Opening styles and ranges per type: `get_opening_catalog` (for `add_openings_by_intent`, `update_opening`). Single
   lintels: `set_opening_lintel`.
 - `copy_to_floor` sources: `list_installation_points` (points), `list_structures` (members), `get_floor_detail` (walls).
 - Measurements: ids from `get_floor_detail` measurements or `list_elements` (kind MEASUREMENT); paths as in
@@ -39,8 +39,9 @@ Tool descriptions say what each tool does; this page says where inputs come from
 ## Validation
 
 - `validate_floor_geometry` after geometry changes; finish with `validate_project_geometry`.
-- Run the `execute_*_action` tool named in the action's `nextTools` with the action id and `modelVersion` from
-  `validate_floor_geometry`; the tool name fixes the action kind.
+- Run the tool named in the action's `nextTools` with its `toolArguments` (`actionId` for `execute_*_action`, target
+  IDs for `remove_wall`, `remove_roof`, `remove_slab`, `remove_opening`, `fit_roof_to_wall_plates`) and the action's
+  `modelVersion` as `expectedModelVersion`; the tool fixes the action kind.
 
 ## Structures and framing
 
@@ -67,7 +68,7 @@ Tool descriptions say what each tool does; this page says where inputs come from
   `preview_framing_system`. Removed sources show as SOURCE_REMOVED in `review_estimate_against_model`.
 - Timber-frame house: `set_technology_build_ups` (or `create_build_up_from_template` + `assign_build_up`) →
   `get_wall_frame` / `get_slab_frame`. Templates: `list_build_ups` `includeTemplates=true` or
-  `kaldrix://projects/build-up-templates`. Openings via `add_opening_by_intent`; the wall frame follows. Joist section,
+  `kaldrix://projects/build-up-templates`. Openings via `add_openings_by_intent`; the wall frame follows. Joist section,
   spacing, direction: `create_framing_system` for the floor or a room.
 - Construction systems: show stairs/chimney results of `preview_construction_system` → `create_construction_system`
   with its `modelVersion`. Managed kinds (footings, ring beams, lintels): `update_construction_system`; `systemId`
@@ -110,7 +111,7 @@ Tool descriptions say what each tool does; this page says where inputs come from
 ## Scene and underlays
 
 - Read `get_project_scene` before any scene write; its `sceneVersion` is `expectedSceneVersion` for
-  `place_graphic_model`, `update_placed_model`, `remove_placed_model`, surface textures and wall texture regions.
+  `place_graphic_models`, `update_placed_model`, `remove_placed_model`, surface textures and wall texture regions.
   Reread after `SCENE_VERSION_CONFLICT`. Asset ids: `list_graphic_assets` (MODEL_3D / TEXTURE).
 - Underlays: read `get_project_underlays` (no GRAPHICS module needed) or the scene first; viewpoints:
   `get_project_scene_viewpoints`. Details: `kaldrix://projects/scene-graphics`.
@@ -118,7 +119,7 @@ Tool descriptions say what each tool does; this page says where inputs come from
 ## Roofs, quick house and site
 
 - `create_quick_house` does not divide rooms: continue with `create_partition`, `label_room`, openings via
-  `add_opening_by_intent` (styles, sizes, ranges from `get_opening_catalog`), then `review_estimate_against_model`.
+  `add_openings_by_intent` (styles, sizes, ranges from `get_opening_catalog`), then `review_estimate_against_model`.
 - `create_roof`: building or floor outline first; editable starting parameters in
   `kaldrix://projects/roof-construction-recipes`. Framing: `preview_framing_system` kind ROOF_RAFTERS with the
   returned `roofAssemblyId` → `create_framing_system`; keep it parametric for adjustment in the app.

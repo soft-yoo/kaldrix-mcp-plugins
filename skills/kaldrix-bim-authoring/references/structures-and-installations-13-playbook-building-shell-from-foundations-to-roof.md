@@ -13,7 +13,7 @@ removed by the backend from building technology and geometry — never create th
      default up to level 0) and `wallMaterial` (CONCRETE_BLOCK default, EXPANDED_CLAY_BLOCK — block count in pcs plus
      mortar; MONOLITHIC_CONCRETE — concrete m³ plus two-sided formwork). Summary: `wallCourses`, `blockCount`.
 2. Outline, floors and partitions per `kaldrix://projects/house-building-workflow` (`set_building_outline`,
-   `create_building_floor`, openings with `add_opening_by_intent`).
+   `create_building_floor`, openings with `add_openings_by_intent`).
 3. `list_construction_systems` per floor — managed systems appear on their own; adjust with
    `update_construction_system` (`params`, per-wall `overrides`, `enabled=false`). Single lintel: `set_opening_lintel`.
 4. Stairs / chimney / railings: `preview_construction_system` → `create_construction_system` (keep `createOpenings`

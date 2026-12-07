@@ -9,7 +9,7 @@ project → building → outline → floors → partitions → room labels. Step
 
 - `create_project` creates one building; keep `created.buildingId`. Outline with `set_building_outline`, then
   `create_building_floor` (`confirm=true`). Partitions once with `create_partition`; rooms are derived, named with
-  `label_room`; never build room rectangles. Openings via `add_opening_by_intent` belong to their wall.
+  `label_room`; never build room rectangles. Openings via `add_openings_by_intent` belong to their wall.
 - `create_roof` on the highest building floor: `roof: {}` gives the app's default roof; `roofType` and, for a pitched
   roof, at most one of `pitchDegrees` (simplest), `ridgeHeight` or `ridgeElevation` override it. Its footprint is the
   effective floor outline; room divisions do not define it. Roof heights are floor-local.
