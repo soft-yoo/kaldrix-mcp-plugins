@@ -126,6 +126,11 @@ Tool descriptions say what each tool does; this page says where inputs come from
 - Change a roof with `update_roof`, not `remove_roof` + `create_roof` (deletes its framing). `validate_project_geometry`
   reports a covering below its minimum pitch (BIM_ROOF_PITCH_BELOW_COVERING_MINIMUM). `roofAssemblyId`: `create_roof`,
   `update_roof` or `list_structures` (`roofAssemblies[].id`).
+- Choose the covering of a pitched roof with `set_roof_covering` (clay or concrete tile, metal sheet, standing seam,
+  trapezoidal sheet, shingle, natural slate; omit `coveringType` to restore the default). It also sets the covering of
+  that roof's framing (spacing left empty follows the covering) and the estimate prices each covering with its own
+  service. Shingle, standing seam and slate lie on full OSB decking without battens. A flat roof or slopes
+  with a roof build-up are refused: change the covering layer of the build-up instead.
 - Site location: a point chosen by the user or returned by `find_land_parcel` / `get_land_parcel_at`; never infer
   coordinates from an incomplete address. After `set_project_location` read `get_project_detail`, then
   `get_land_parcel_at` for the saved point. Parcel boundaries are degrees; never send them to outline tools (metres).
