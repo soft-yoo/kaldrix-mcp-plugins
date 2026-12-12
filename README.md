@@ -1,6 +1,6 @@
 # Kaldrix 3D Construction & Cost Estimation: MCP plugins for AI assistants
 
-[English](#kaldrix-3d-construction--cost-estimation-mcp-plugins-for-ai-assistants) · [Polski](#pluginy-kaldrix-dla-asystentów-ai)
+[English](#kaldrix-3d-construction--cost-estimation-mcp-plugins-for-ai-assistants) · [Setup videos](#setup-videos) · [Polski](#pluginy-kaldrix-dla-asystentów-ai) · [Filmy krok po kroku](#filmy-krok-po-kroku)
 
 **How much does the roof cost?** If the estimate is in [Kaldrix](https://kaldrix.pl/en.html), ask your AI assistant. Start with the server address. You can try it without downloading a file.
 
@@ -15,6 +15,28 @@
 ```text
 https://api.kaldrix.pl/mcp
 ```
+
+## Setup videos
+
+Follow the steps in order. Select a preview to download a WebM recording with Polish captions. You can watch without a GitHub account.
+
+| Video | What to do |
+| --- | --- |
+| [![ChatGPT and Claude in Kaldrix company settings](https://github.com/soft-yoo/kaldrix-mcp-plugins/blob/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-pl.png?raw=true)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-pl.webm) [1. Start in Kaldrix](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-pl.webm) | Open [MCP server](https://app.kaldrix.pl/settings/mcp) under **Settings → Company**. In **Connection**, check company access. If disabled, ask someone with full access to company settings to enable it. Under **How to connect**, choose ChatGPT or Claude. |
+| [![The ZIP upload option in ChatGPT](https://github.com/soft-yoo/kaldrix-mcp-plugins/blob/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/chatgpt-pl.png?raw=true)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/chatgpt-pl.webm) [2A. Add to ChatGPT](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/chatgpt-pl.webm) | Download [kaldrix-chatgpt.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-chatgpt.zip). Open [ChatGPT plugins](https://chatgpt.com/plugins), choose **Add → Add ZIP file**, select the ZIP and click **Add plugin**. If prompted, enter `https://api.kaldrix.pl/mcp`. |
+| [![Upload plugin in Claude](https://github.com/soft-yoo/kaldrix-mcp-plugins/blob/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/claude-pl.png?raw=true)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/claude-pl.webm) [2B. Add to Claude](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/claude-pl.webm) | Download [kaldrix-claude.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-claude.zip). Open [Claude plugins](https://claude.ai/plugins), select **Add → Upload plugin → browse**, choose the ZIP and check the preview. Click **Upload**. Connect Kaldrix under **Connectors**. |
+| [![Checking the assistant and company on the Kaldrix consent screen](https://github.com/soft-yoo/kaldrix-mcp-plugins/blob/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/login-pl.png?raw=true)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/login-pl.webm) [3. Connect your account](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/login-pl.webm) | Start the connection in your AI app. Sign in if asked. With an active Kaldrix session you may go straight to the consent screen, as shown in ChatGPT. Check the company, [choose permissions](#sign-in-to-the-right-company) and select **Allow access** only if you agree. The video stops before approval. |
+
+**Choose either 2A or 2B.** Until the plugins appear in the official directories, use the ZIP links above or the **Download ZIP and open…** button in Kaldrix. The button downloads the ZIP from GitHub and opens the plugin page in a new tab. Upload the entire file from Downloads without unpacking it. If uploads are unavailable on your account, check the [connection options](#choose-your-ai-tool).
+
+<details>
+<summary>Optional Gemini web skill for reviewing files</summary>
+
+[![Kaldrix export review in Gemini Skills](https://github.com/soft-yoo/kaldrix-mcp-plugins/blob/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/gemini-pl.png?raw=true)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/gemini-pl.webm) [Add the skill in Gemini](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/gemini-pl.webm)
+
+Download [kaldrix-gemini-skill.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-gemini-skill.zip). If your account has [Gemini Skills](https://gemini.google.com/customize/skills), select **Create → Upload → Files**, choose the ZIP, [review the instructions](https://github.com/soft-yoo/kaldrix-mcp-plugins/blob/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/SKILL.md) and click **Create**. Attach an exported estimate, offer or schedule. This skill works with the content you provide and has no MCP connection to your company. For live project data in a terminal, see [Gemini CLI](#gemini-cli).
+
+</details>
 
 **Check the connection.** Replace Oak House with your project name.
 
@@ -51,7 +73,7 @@ A **skill** is a set of instructions for a task. The plugin includes the connect
 
 1. Sign in to [Kaldrix](https://app.kaldrix.pl/) and select the company you want to connect. Check that the **AI** feature is on in **Subscription → Features**. If it is off, ask the company owner to check the plan and enable it.
 2. Open [**Tools → MCP server**](https://app.kaldrix.pl/settings/mcp) or **Company settings → MCP server**. Select **Connection**. If connections are off, ask someone with full access to **Company details and settings** to enable them and confirm the change for the company.
-3. Choose your AI tool to see connection instructions and available plugins. If it asks for a server URL, use **Copy address** in Kaldrix. The public Kaldrix address is `https://api.kaldrix.pl/mcp`.
+3. Choose ChatGPT or Claude to see connection instructions and available plugins. For other tools, see the [list below](#choose-your-ai-tool). If it asks for a server URL, use **Copy address** in Kaldrix. The public Kaldrix address is `https://api.kaldrix.pl/mcp`.
 
 **Older versions of Kaldrix** used **Agents → Add an agent → Connectors**.
 
@@ -61,20 +83,20 @@ A **skill** is a set of instructions for a task. The plugin includes the connect
 
 We’re working on getting Kaldrix listed in official AI app directories. You can connect now using the steps below.
 
-**ChatGPT in a browser and Claude on the web or desktop only need the address.** The file named `kaldrix-chatgpt.zip` is for Codex. If you run an install command, it downloads the package for you.
+ChatGPT and Claude can connect by address. For the optional plugin, follow the [setup videos](#setup-videos). If you run an install command, it downloads the package for you.
 
 For a manual download, use a link in the table. The green **Code → Download ZIP** button gives you the whole repository. None of the packages contain your company data.
 
 | AI tool | How to connect | Package |
 | --- | --- | --- |
-| ChatGPT in a browser | [Add a custom MCP server](#chatgpt-web) | Connect by address |
+| ChatGPT in a browser | [Add a custom MCP server](#chatgpt-web) | Optional on the web [kaldrix-chatgpt.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-chatgpt.zip) |
 | Codex | [Connect from Codex](#codex) | Optional instructions in [kaldrix-chatgpt.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-chatgpt.zip) |
 | Claude Code | [Install the plugin](#claude-code) | [kaldrix-claude.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-claude.zip) |
-| Claude, Claude Desktop and Cowork | [Add a custom connector](#claude-claude-desktop-and-cowork) | Connect by address |
+| Claude, Claude Desktop and Cowork | [Add a custom connector](#claude-claude-desktop-and-cowork) | Optional on the web [kaldrix-claude.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-claude.zip) |
 | Gemini CLI | [Install the extension](#gemini-cli) | [kaldrix-gemini.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-gemini.zip) |
 | Another MCP client | [Connect by address](#manual-mcp-connection) | Connect by address |
 
-See the [latest release](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest) for all downloads and the `SHA256SUMS` file. To verify downloaded ZIP files, place them next to that file and run `sha256sum -c SHA256SUMS --ignore-missing`.
+See the [latest release](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest) for the MCP packages and the `SHA256SUMS` file. To verify downloaded ZIP files, place them next to that file and run `sha256sum -c SHA256SUMS --ignore-missing`.
 
 <a name="chatgpt-and-codex"></a>
 
@@ -151,7 +173,7 @@ If your assistant is missing a new feature, check how you connected. Installing 
 
 ## Sign in to the right company
 
-1. Sign in on the Kaldrix page opened by your AI tool, using your own account. If you use a password, first use **My Profile → Security → Turn on the phone code** in Kaldrix to set up an authenticator app on your phone. Google sign-in skips the extra Kaldrix code.
+1. If asked, sign in on the Kaldrix page opened by your AI tool using your own account. If you use a password, first use **My Profile → Security → Turn on the phone code** in Kaldrix to set up an authenticator app on your phone. Google sign-in skips the extra Kaldrix code.
 2. On the consent screen, check the selected company and the requested access. To try the examples with read-only access, select **Read** in the areas you want to use and clear **Create and edit** and **Delete** wherever they are selected. Confirm with **Allow access** and return to your AI tool.
 3. Open **MCP server → MCP clients** in Kaldrix to manage your connections. If you chose the wrong company, select your tool, choose **Disconnect tool** and reconnect to the right company.
 
@@ -184,7 +206,7 @@ Kaldrix reads and saves company data through its MCP server. Your AI provider ca
 
 # Pluginy Kaldrix dla asystentów AI
 
-[English](#kaldrix-3d-construction--cost-estimation-mcp-plugins-for-ai-assistants) · [Polski](#pluginy-kaldrix-dla-asystentów-ai)
+[English](#kaldrix-3d-construction--cost-estimation-mcp-plugins-for-ai-assistants) · [Setup videos](#setup-videos) · [Polski](#pluginy-kaldrix-dla-asystentów-ai) · [Filmy krok po kroku](#filmy-krok-po-kroku)
 
 **Ile kosztuje dach?** Jeśli masz kosztorys w [Kaldrix](https://kaldrix.pl/), możesz o to zapytać swojego asystenta AI. Na początek wystarczy adres serwera. Nie musisz nic pobierać.
 
@@ -199,6 +221,28 @@ Kaldrix reads and saves company data through its MCP server. Your AI provider ca
 ```text
 https://api.kaldrix.pl/mcp
 ```
+
+## Filmy krok po kroku
+
+Kliknij podgląd, aby pobrać nagranie WebM z polskimi napisami. Nie musisz logować się do GitHuba.
+
+| Film | Co zrobić |
+| --- | --- |
+| [![Wybór ChatGPT i Claude w ustawieniach firmy](https://github.com/soft-yoo/kaldrix-mcp-plugins/blob/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-pl.png?raw=true)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-pl.webm) [1. Zacznij w Kaldrix](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-pl.webm) | Wybierz **Ustawienia → Firma → [Serwer MCP](https://app.kaldrix.pl/settings/mcp) → Połączenie**. Sprawdź dostęp dla firmy. Jeśli jest wyłączony, osoba z pełnym dostępem do ustawień firmy klika **Włącz serwer MCP** i potwierdza zmianę. W sekcji **Jak się połączyć** wybierz ChatGPT lub Claude. |
+| [![Przesyłanie archiwum wtyczki w ChatGPT](https://github.com/soft-yoo/kaldrix-mcp-plugins/blob/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/chatgpt-pl.png?raw=true)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/chatgpt-pl.webm) [2A. Dodaj do ChatGPT](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/chatgpt-pl.webm) | Pobierz [kaldrix-chatgpt.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-chatgpt.zip). We [wtyczkach ChatGPT](https://chatgpt.com/plugins) wybierz **Dodaj → Prześlij archiwum wtyczki** (Add ZIP file). Wskaż ZIP i kliknij **Dodaj wtyczkę**. Jeśli ChatGPT zapyta o adres, wpisz `https://api.kaldrix.pl/mcp`. |
+| [![Opcja Upload plugin w Claude](https://github.com/soft-yoo/kaldrix-mcp-plugins/blob/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/claude-pl.png?raw=true)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/claude-pl.webm) [2B. Dodaj do Claude](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/claude-pl.webm) | Pobierz [kaldrix-claude.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-claude.zip). We [wtyczkach Claude](https://claude.ai/plugins) wybierz **Add → Upload plugin → browse**. Wskaż ZIP, sprawdź podgląd i kliknij **Upload**. W sekcji **Connectors** połącz Kaldrix. |
+| [![Sprawdzenie asystenta i firmy na ekranie zgody w Kaldrix](https://github.com/soft-yoo/kaldrix-mcp-plugins/blob/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/login-pl.png?raw=true)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/login-pl.webm) [3. Połącz konto](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/login-pl.webm) | Rozpocznij połączenie w narzędziu AI. Zaloguj się, jeśli Kaldrix o to poprosi. Przy aktywnej sesji od razu zobaczysz ekran zgody, tak jak na filmie z ChatGPT. Sprawdź firmę i [wybierz uprawnienia](#zaloguj-się-do-właściwej-firmy). Jeśli się zgadzasz, kliknij **Zezwól na dostęp**. Nagranie kończy się przed zatwierdzeniem. |
+
+**Wybierz krok 2A albo 2B.** Do czasu publikacji w katalogach skorzystaj z powyższych linków lub przycisku w Kaldrix. Przycisk **Pobierz ZIP i otwórz…** rozpocznie pobieranie z GitHuba i otworzy wtyczki w nowej karcie. Wgraj tam cały ZIP z folderu Pobrane bez rozpakowywania. Jeśli na Twoim koncie brakuje tej opcji, sprawdź [inne sposoby połączenia](#wybierz-narzędzie-ai).
+
+<details>
+<summary>Opcjonalna umiejętność Gemini do sprawdzania plików w przeglądarce</summary>
+
+[![Sprawdzanie eksportów Kaldrix na liście umiejętności Gemini](https://github.com/soft-yoo/kaldrix-mcp-plugins/blob/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/gemini-pl.png?raw=true)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/gemini-pl.webm) [Dodaj umiejętność w Gemini](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/gemini-pl.webm)
+
+Pobierz [kaldrix-gemini-skill.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-gemini-skill.zip). Jeśli masz dostęp do [umiejętności Gemini](https://gemini.google.com/customize/skills), wybierz **Utwórz → Prześlij → pliki**. Wskaż ZIP, [sprawdź instrukcje](https://github.com/soft-yoo/kaldrix-mcp-plugins/blob/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/SKILL.md) i kliknij **Utwórz**. Dołącz wyeksportowany kosztorys, ofertę lub harmonogram. Umiejętność działa na dostarczonych materiałach i nie łączy się z firmą przez MCP. Dostęp do bieżących danych z terminala opisuje [instrukcja Gemini CLI](#instalacja-w-gemini-cli).
+
+</details>
 
 **Sprawdź połączenie.** Zamiast „Dom przy Dębowej” wpisz nazwę swojego projektu.
 
@@ -233,7 +277,7 @@ Jeśli asystent nie widzi kosztorysu, sprawdź nazwę projektu, [wybraną firmę
 
 1. Zaloguj się do [Kaldrix](https://app.kaldrix.pl/) i wybierz firmę, którą chcesz połączyć. Sprawdź w **Subskrypcja → Funkcje**, czy moduł **AI** jest włączony. Jeśli jest wyłączony, poproś właściciela firmy o sprawdzenie planu i włączenie modułu.
 2. Wybierz [**Narzędzia → Serwer MCP**](https://app.kaldrix.pl/settings/mcp) lub **Ustawienia firmy → Serwer MCP**. Otwórz zakładkę **Połączenie**. Jeśli połączenia są wyłączone, poproś osobę z pełnym dostępem do **Danych i ustawień firmy** o ich włączenie i potwierdzenie zmiany dla całej firmy.
-3. Wybierz narzędzie AI, aby zobaczyć instrukcje połączenia i dostępne wtyczki. Jeśli poprosi o adres serwera, użyj przycisku **Kopiuj adres** w Kaldrix. Publiczny adres Kaldrix to `https://api.kaldrix.pl/mcp`.
+3. Wybierz ChatGPT lub Claude, aby zobaczyć instrukcje połączenia i dostępne wtyczki. Pozostałe narzędzia znajdziesz [na liście poniżej](#wybierz-narzędzie-ai). Jeśli poprosi o adres serwera, użyj przycisku **Kopiuj adres** w Kaldrix. Publiczny adres Kaldrix to `https://api.kaldrix.pl/mcp`.
 
 **W starszych wersjach Kaldrix** wybierz **Agenci → Dodaj agenta → Konektory**.
 
@@ -243,20 +287,20 @@ Jeśli asystent nie widzi kosztorysu, sprawdź nazwę projektu, [wybraną firmę
 
 Pracujemy nad dodaniem Kaldrix do oficjalnych katalogów aplikacji AI. Już teraz możesz połączyć się według poniższych instrukcji.
 
-**Używasz ChatGPT lub Claude w przeglądarce? Wystarczy adres.** Plik `kaldrix-chatgpt.zip` jest dla Codexa. Jeśli korzystasz z polecenia instalacji, program sam pobierze wtyczkę.
+ChatGPT i Claude możesz połączyć przez adres. Jeśli chcesz też wtyczkę, zobacz [filmy krok po kroku](#filmy-krok-po-kroku). Jeśli korzystasz z polecenia instalacji, program sam pobierze wtyczkę.
 
 Jeśli pobierasz plik samodzielnie, użyj linku w tabeli. Zielony przycisk **Code → Download ZIP** pobiera cały kod projektu. Paczki nie zawierają danych Twojej firmy.
 
 | Narzędzie AI | Jak podłączyć | Paczka |
 | --- | --- | --- |
-| ChatGPT w przeglądarce | [Dodaj własny serwer MCP](#chatgpt-w-przeglądarce) | Połączenie przez adres |
+| ChatGPT w przeglądarce | [Dodaj własny serwer MCP](#chatgpt-w-przeglądarce) | W przeglądarce opcjonalnie [kaldrix-chatgpt.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-chatgpt.zip) |
 | Codex | [Podłącz w Codex](#połączenie-w-codex) | Opcjonalne instrukcje w [kaldrix-chatgpt.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-chatgpt.zip) |
 | Claude Code | [Zainstaluj wtyczkę](#instalacja-w-claude-code) | [kaldrix-claude.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-claude.zip) |
-| Claude, Claude Desktop i Cowork | [Dodaj własny konektor](#claude-claude-desktop-i-cowork) | Połączenie przez adres |
+| Claude, Claude Desktop i Cowork | [Dodaj własny konektor](#claude-claude-desktop-i-cowork) | W przeglądarce opcjonalnie [kaldrix-claude.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-claude.zip) |
 | Gemini CLI | [Zainstaluj rozszerzenie](#instalacja-w-gemini-cli) | [kaldrix-gemini.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-gemini.zip) |
 | Inne narzędzie MCP | [Połącz przez adres](#ręczne-połączenie-mcp) | Połączenie przez adres |
 
-W [najnowszym wydaniu](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest) znajdziesz wszystkie pliki i listę sum kontrolnych `SHA256SUMS`. Aby sprawdzić pobrane paczki ZIP, umieść je obok tego pliku i wpisz `sha256sum -c SHA256SUMS --ignore-missing`.
+W [najnowszym wydaniu](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest) znajdziesz paczki MCP i listę sum kontrolnych `SHA256SUMS`. Aby sprawdzić pobrane paczki ZIP, umieść je obok tego pliku i wpisz `sha256sum -c SHA256SUMS --ignore-missing`.
 
 <a name="instalacja-w-chatgpt-i-codex"></a>
 
@@ -331,7 +375,7 @@ Jeśli w narzędziu AI brakuje nowej funkcji, sprawdź sposób połączenia. Zai
 
 ## Zaloguj się do właściwej firmy
 
-1. Na stronie Kaldrix otwartej przez narzędzie AI zaloguj się na własne konto. Jeśli logujesz się hasłem, najpierw wybierz w Kaldrix **Mój profil → Bezpieczeństwo → Włącz kod z telefonu** i skonfiguruj aplikację do kodów. Przy logowaniu przez Google ten dodatkowy kod Kaldrix nie jest potrzebny.
+1. Jeśli Kaldrix poprosi o logowanie, użyj własnego konta. Jeśli logujesz się hasłem, najpierw wybierz w Kaldrix **Mój profil → Bezpieczeństwo → Włącz kod z telefonu** i skonfiguruj aplikację do kodów. Przy logowaniu przez Google ten dodatkowy kod Kaldrix nie jest potrzebny.
 2. Na ekranie zgody sprawdź firmę i zakres dostępu. Aby wypróbować przykłady z samym odczytem, wybierz **Odczyt** w potrzebnych obszarach i odznacz **Zapis i zmiany** oraz **Usuwanie** tam, gdzie te pola są zaznaczone. Kliknij **Zezwól na dostęp** i wróć do narzędzia AI.
 3. W Kaldrix otwórz **Serwer MCP → Klienci MCP**, aby zarządzać swoimi połączeniami. Jeśli widzisz niewłaściwą firmę, wybierz narzędzie, kliknij **Odłącz narzędzie** i połącz się ponownie z właściwą firmą.
 
