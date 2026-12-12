@@ -1,6 +1,13 @@
 # Kaldrix 3D Construction & Cost Estimation: MCP plugins for AI assistants
 
-[English](#kaldrix-3d-construction--cost-estimation-mcp-plugins-for-ai-assistants) · [Polski](#pluginy-kaldrix-dla-asystentów-ai) · [Filmy po polsku](#filmy-krok-po-kroku)
+## Spis treści · Contents
+
+| [Polski](#pluginy-kaldrix-dla-asystentów-ai) | [English](#where-to-find-things-in-kaldrix) |
+| --- | --- |
+| **[▶ Filmy krok po kroku](#filmy-krok-po-kroku)**<br>[Kaldrix](#film-kaldrix) · [ChatGPT](#film-chatgpt) · [Claude](#film-claude) · [Uprawnienia](#film-permissions) · [Gemini do plików](#film-gemini) | **[▶ Setup videos](#setup-videos)**<br>[Kaldrix](#video-kaldrix) · [ChatGPT](#video-chatgpt) · [Claude](#video-claude) · [Permissions](#video-permissions) · [Gemini for files](#video-gemini) |
+| [Gdzie co znaleźć](#gdzie-co-znaleźć-w-kaldrix) · [Włącz MCP dla firmy](#ustaw-firmę-w-kaldrix) | [Find the right tab](#where-to-find-things-in-kaldrix) · [Enable MCP](#set-up-your-company-in-kaldrix) |
+| [Serwer czy wtyczka?](#kiedy-wystarczy-samo-połączenie) · [Pobieranie i instalacja](#wybierz-narzędzie-ai) · [Aktualizacje](#jak-zaktualizować-połączenie) | [Server or plugin?](#when-is-a-connection-enough) · [Downloads and setup](#choose-your-ai-tool) · [Updates](#how-to-update) |
+| [Logowanie i dostęp](#zaloguj-się-do-właściwej-firmy) · [Przykłady](#wypróbuj-na-swoich-projektach) · [Dane i prywatność](#dokąd-trafiają-dane) | [Sign-in and access](#sign-in-to-the-right-company) · [Examples](#try-it-on-your-own-projects) · [Data and privacy](#where-your-data-goes) |
 
 ## Where to find things in Kaldrix
 
@@ -30,7 +37,7 @@ https://api.kaldrix.pl/mcp
 
 Follow the steps in order. Press ▶ to play a video with Polish captions. You can watch without a GitHub account. Use **Download** below the player to save the WebM file.
 
-[1. Kaldrix](#video-kaldrix) · [2A. ChatGPT](#video-chatgpt) · [2B. Claude](#video-claude) · [3. Permissions](#video-permissions)
+[1. Kaldrix](#video-kaldrix) · [2A. ChatGPT](#video-chatgpt) · [2B. Claude](#video-claude) · [3. Permissions](#video-permissions) · [↑ Contents](#spis-treści--contents)
 
 **Choose either 2A or 2B.** Until the plugins appear in the official directories, use the ZIP links below or the **Download ZIP and open…** button in Kaldrix. The button downloads the ZIP from GitHub and opens the plugin page in a new tab. Upload the entire file from Downloads without unpacking it. If uploads are unavailable on your account, check the [connection options](#choose-your-ai-tool).
 
@@ -42,7 +49,7 @@ Open [MCP server](https://app.kaldrix.pl/settings/mcp) under **Settings → Comp
 
 [1. Start in Kaldrix](https://github.com/user-attachments/assets/f67b31f9-837f-4c01-9f2f-56282e55615e)
 
-[Download (WebM, 38 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-pl.webm)
+[Download (WebM, 38 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-pl.webm) · [↑ Contents](#spis-treści--contents)
 
 <a name="video-chatgpt"></a>
 
@@ -52,7 +59,7 @@ Download [kaldrix-chatgpt.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/r
 
 [2A. Add to ChatGPT](https://github.com/user-attachments/assets/98066ad9-8eca-476c-a8b1-2fbb6f0998bf)
 
-[Download (WebM, 28 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/chatgpt-pl.webm)
+[Download (WebM, 28 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/chatgpt-pl.webm) · [↑ Contents](#spis-treści--contents)
 
 <a name="video-claude"></a>
 
@@ -62,7 +69,7 @@ Download [kaldrix-claude.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/re
 
 [2B. Add to Claude](https://github.com/user-attachments/assets/bf5e45f3-d4bc-4e3d-b857-90e3c395403d)
 
-[Download (WebM, 30 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/claude-pl.webm)
+[Download (WebM, 30 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/claude-pl.webm) · [↑ Contents](#spis-treści--contents)
 
 <a name="video-permissions"></a>
 
@@ -72,24 +79,23 @@ Start the connection in your AI app. Sign in if asked. With an active Kaldrix se
 
 [3. Connect your account](https://github.com/user-attachments/assets/2da8ede9-1129-4c76-a087-49f9cc454a1a)
 
-[Download (WebM, 40 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/login-pl.webm)
-
-<details>
-<summary>Optional Gemini web skill for reviewing files</summary>
-
-[Add the skill in Gemini](https://github.com/user-attachments/assets/0b817fb9-745b-40c7-ad7d-2ba5e94c99be)
-
-[Download](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/gemini-pl.webm)
-
-Download [kaldrix-gemini-skill.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-gemini-skill.zip). If your account has [Gemini Skills](https://gemini.google.com/customize/skills), select **Create → Upload → Files**, choose the ZIP, [review the instructions](https://github.com/soft-yoo/kaldrix-mcp-plugins/blob/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/SKILL.md) and click **Create**. Attach an exported estimate, offer or schedule. This skill works with the content you provide and has no MCP connection to your company. For live project data in a terminal, see [Gemini CLI](#gemini-cli).
-
-</details>
+[Download (WebM, 40 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/login-pl.webm) · [↑ Contents](#spis-treści--contents)
 
 **Check the connection.** Replace Oak House with your project name.
 
 > How much does the roof cost in the Oak House estimate? Tell me which estimate you used. Don’t change anything.
 
 If the assistant can’t find the estimate, check the project name, [selected company and access to prices](#sign-in-to-the-right-company).
+
+<a name="video-gemini"></a>
+
+### Gemini in a browser · Review exported files
+
+[Add the skill in Gemini](https://github.com/user-attachments/assets/0b817fb9-745b-40c7-ad7d-2ba5e94c99be)
+
+[Download](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/gemini-pl.webm) · [↑ Contents](#spis-treści--contents)
+
+Download [kaldrix-gemini-skill.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-gemini-skill.zip). If your account has [Gemini Skills](https://gemini.google.com/customize/skills), select **Create → Upload → Files**, choose the ZIP, [review the instructions](https://github.com/soft-yoo/kaldrix-mcp-plugins/blob/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/SKILL.md) and click **Create**. Attach an exported estimate, offer or schedule. This skill works with the content you provide and has no MCP connection to your company. For live project data in a terminal, see [Gemini CLI](#gemini-cli).
 
 <a name="quick-start"></a>
 
@@ -253,7 +259,7 @@ Kaldrix reads and saves company data through its MCP server. Your AI provider ca
 
 # Pluginy Kaldrix dla asystentów AI
 
-[English](#kaldrix-3d-construction--cost-estimation-mcp-plugins-for-ai-assistants) · [Polski](#pluginy-kaldrix-dla-asystentów-ai)
+[↑ Spis treści](#spis-treści--contents) · [Filmy krok po kroku](#filmy-krok-po-kroku) · [English](#where-to-find-things-in-kaldrix)
 
 ## Gdzie co znaleźć w Kaldrix?
 
@@ -283,7 +289,7 @@ https://api.kaldrix.pl/mcp
 
 Wybierz ▶, żeby obejrzeć film z polskimi napisami. Nie musisz logować się do GitHuba. Jeśli chcesz zapisać plik WebM, wybierz **Pobierz film**.
 
-[1. Kaldrix](#film-kaldrix) · [2A. ChatGPT](#film-chatgpt) · [2B. Claude](#film-claude) · [3. Uprawnienia](#film-permissions)
+[1. Kaldrix](#film-kaldrix) · [2A. ChatGPT](#film-chatgpt) · [2B. Claude](#film-claude) · [3. Uprawnienia](#film-permissions) · [↑ Spis treści](#spis-treści--contents)
 
 **Wybierz krok 2A albo 2B.** Do czasu publikacji w katalogach skorzystaj z linków poniżej lub przycisku w Kaldrix. Przycisk **Pobierz ZIP i otwórz…** rozpocznie pobieranie z GitHuba i otworzy wtyczki w nowej karcie. Wgraj tam cały ZIP z folderu Pobrane bez rozpakowywania. Jeśli na Twoim koncie brakuje tej opcji, sprawdź [inne sposoby połączenia](#wybierz-narzędzie-ai).
 
@@ -295,7 +301,7 @@ Wybierz **Ustawienia → Firma → [Serwer MCP](https://app.kaldrix.pl/settings/
 
 [1. Zacznij w Kaldrix](https://github.com/user-attachments/assets/f67b31f9-837f-4c01-9f2f-56282e55615e)
 
-[Pobierz film (WebM, 38 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-pl.webm)
+[Pobierz film (WebM, 38 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-pl.webm) · [↑ Spis treści](#spis-treści--contents)
 
 <a name="film-chatgpt"></a>
 
@@ -305,7 +311,7 @@ Pobierz [kaldrix-chatgpt.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/re
 
 [2A. Dodaj do ChatGPT](https://github.com/user-attachments/assets/98066ad9-8eca-476c-a8b1-2fbb6f0998bf)
 
-[Pobierz film (WebM, 28 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/chatgpt-pl.webm)
+[Pobierz film (WebM, 28 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/chatgpt-pl.webm) · [↑ Spis treści](#spis-treści--contents)
 
 <a name="film-claude"></a>
 
@@ -315,7 +321,7 @@ Pobierz [kaldrix-claude.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/rel
 
 [2B. Dodaj do Claude](https://github.com/user-attachments/assets/bf5e45f3-d4bc-4e3d-b857-90e3c395403d)
 
-[Pobierz film (WebM, 30 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/claude-pl.webm)
+[Pobierz film (WebM, 30 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/claude-pl.webm) · [↑ Spis treści](#spis-treści--contents)
 
 <a name="film-permissions"></a>
 
@@ -325,24 +331,23 @@ Rozpocznij połączenie w narzędziu AI. Zaloguj się, jeśli Kaldrix o to popro
 
 [3. Połącz konto](https://github.com/user-attachments/assets/2da8ede9-1129-4c76-a087-49f9cc454a1a)
 
-[Pobierz film (WebM, 40 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/login-pl.webm)
-
-<details>
-<summary>Opcjonalna umiejętność Gemini do sprawdzania plików w przeglądarce</summary>
-
-[Dodaj umiejętność w Gemini](https://github.com/user-attachments/assets/0b817fb9-745b-40c7-ad7d-2ba5e94c99be)
-
-[Pobierz film](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/gemini-pl.webm)
-
-Pobierz [kaldrix-gemini-skill.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-gemini-skill.zip). Jeśli masz dostęp do [umiejętności Gemini](https://gemini.google.com/customize/skills), wybierz **Utwórz → Prześlij → pliki**. Wskaż ZIP, [sprawdź instrukcje](https://github.com/soft-yoo/kaldrix-mcp-plugins/blob/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/SKILL.md) i kliknij **Utwórz**. Dołącz wyeksportowany kosztorys, ofertę lub harmonogram. Umiejętność działa na dostarczonych materiałach i nie łączy się z firmą przez MCP. Dostęp do bieżących danych z terminala opisuje [instrukcja Gemini CLI](#instalacja-w-gemini-cli).
-
-</details>
+[Pobierz film (WebM, 40 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/login-pl.webm) · [↑ Spis treści](#spis-treści--contents)
 
 **Sprawdź połączenie.** Zamiast „Dom przy Dębowej” wpisz nazwę swojego projektu.
 
 > Ile kosztuje dach w projekcie Dom przy Dębowej? Podaj też nazwę kosztorysu, z którego bierzesz kwotę. Niczego nie zmieniaj.
 
 Jeśli asystent nie widzi kosztorysu, sprawdź nazwę projektu, [wybraną firmę i dostęp do cen](#zaloguj-się-do-właściwej-firmy).
+
+<a name="film-gemini"></a>
+
+### Gemini w przeglądarce · Sprawdzanie plików
+
+[Dodaj umiejętność w Gemini](https://github.com/user-attachments/assets/0b817fb9-745b-40c7-ad7d-2ba5e94c99be)
+
+[Pobierz film](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/gemini-pl.webm) · [↑ Spis treści](#spis-treści--contents)
+
+Pobierz [kaldrix-gemini-skill.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-gemini-skill.zip). Jeśli masz dostęp do [umiejętności Gemini](https://gemini.google.com/customize/skills), wybierz **Utwórz → Prześlij → pliki**. Wskaż ZIP, [sprawdź instrukcje](https://github.com/soft-yoo/kaldrix-mcp-plugins/blob/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/SKILL.md) i kliknij **Utwórz**. Dołącz wyeksportowany kosztorys, ofertę lub harmonogram. Umiejętność działa na dostarczonych materiałach i nie łączy się z firmą przez MCP. Dostęp do bieżących danych z terminala opisuje [instrukcja Gemini CLI](#instalacja-w-gemini-cli).
 
 ## Kiedy wystarczy samo połączenie?
 
