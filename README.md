@@ -18,16 +18,51 @@ https://api.kaldrix.pl/mcp
 
 ## Setup videos
 
-Follow the steps in order. Press ▶ to play a video with Polish captions. You can watch without a GitHub account. Use **Download** if you prefer to save the WebM file.
+Follow the steps in order. Press ▶ to play a video with Polish captions. You can watch without a GitHub account. Use **Download** below the player to save the WebM file.
 
-| Video | What to do |
-| --- | --- |
-| [1. Start in Kaldrix](https://github.com/user-attachments/assets/f67b31f9-837f-4c01-9f2f-56282e55615e) | **1. Start in Kaldrix**<br>Open [MCP server](https://app.kaldrix.pl/settings/mcp) under **Settings → Company**. In **Connection**, check company access. If disabled, ask someone with full access to company settings to enable it. Under **How to connect**, choose ChatGPT or Claude.<br>[Download](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-pl.webm) |
-| [2A. Add to ChatGPT](https://github.com/user-attachments/assets/98066ad9-8eca-476c-a8b1-2fbb6f0998bf) | **2A. Add to ChatGPT**<br>Download [kaldrix-chatgpt.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-chatgpt.zip). Open [ChatGPT plugins](https://chatgpt.com/plugins), choose **Add → Add ZIP file**, select the ZIP and click **Add plugin**. If prompted, enter `https://api.kaldrix.pl/mcp`.<br>[Download](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/chatgpt-pl.webm) |
-| [2B. Add to Claude](https://github.com/user-attachments/assets/bf5e45f3-d4bc-4e3d-b857-90e3c395403d) | **2B. Add to Claude**<br>Download [kaldrix-claude.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-claude.zip). Open [Claude plugins](https://claude.ai/plugins), select **Add → Upload plugin → browse**, choose the ZIP and check the preview. Click **Upload**. Connect Kaldrix under **Connectors**.<br>[Download](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/claude-pl.webm) |
-| [3. Connect your account](https://github.com/user-attachments/assets/2da8ede9-1129-4c76-a087-49f9cc454a1a) | **3. Connect your account**<br>Start the connection in your AI app. Sign in if asked. With an active Kaldrix session you may go straight to the consent screen, as shown in ChatGPT. Check the company, [choose permissions](#sign-in-to-the-right-company) and select **Allow access** only if you agree. The video stops before approval.<br>[Download](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/login-pl.webm) |
+[1. Kaldrix](#video-kaldrix) · [2A. ChatGPT](#video-chatgpt) · [2B. Claude](#video-claude) · [3. Permissions](#video-permissions)
 
-**Choose either 2A or 2B.** Until the plugins appear in the official directories, use the ZIP links above or the **Download ZIP and open…** button in Kaldrix. The button downloads the ZIP from GitHub and opens the plugin page in a new tab. Upload the entire file from Downloads without unpacking it. If uploads are unavailable on your account, check the [connection options](#choose-your-ai-tool).
+**Choose either 2A or 2B.** Until the plugins appear in the official directories, use the ZIP links below or the **Download ZIP and open…** button in Kaldrix. The button downloads the ZIP from GitHub and opens the plugin page in a new tab. Upload the entire file from Downloads without unpacking it. If uploads are unavailable on your account, check the [connection options](#choose-your-ai-tool).
+
+<a name="video-kaldrix"></a>
+
+### 1. Start in Kaldrix
+
+Open [MCP server](https://app.kaldrix.pl/settings/mcp) under **Settings → Company**. In **Connection**, check company access. If disabled, ask someone with full access to company settings to enable it. Under **How to connect**, choose ChatGPT or Claude.
+
+[1. Start in Kaldrix](https://github.com/user-attachments/assets/f67b31f9-837f-4c01-9f2f-56282e55615e)
+
+[Download (WebM, 38 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-pl.webm)
+
+<a name="video-chatgpt"></a>
+
+### 2A. Add to ChatGPT
+
+Download [kaldrix-chatgpt.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-chatgpt.zip). Open [ChatGPT plugins](https://chatgpt.com/plugins), choose **Add → Add ZIP file**, select the ZIP and click **Add plugin**. If prompted, enter `https://api.kaldrix.pl/mcp`.
+
+[2A. Add to ChatGPT](https://github.com/user-attachments/assets/98066ad9-8eca-476c-a8b1-2fbb6f0998bf)
+
+[Download (WebM, 28 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/chatgpt-pl.webm)
+
+<a name="video-claude"></a>
+
+### 2B. Add to Claude
+
+Download [kaldrix-claude.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-claude.zip). Open [Claude plugins](https://claude.ai/plugins), select **Add → Upload plugin → browse**, choose the ZIP and check the preview. Click **Upload**. Connect Kaldrix under **Connectors**.
+
+[2B. Add to Claude](https://github.com/user-attachments/assets/bf5e45f3-d4bc-4e3d-b857-90e3c395403d)
+
+[Download (WebM, 30 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/claude-pl.webm)
+
+<a name="video-permissions"></a>
+
+### 3. Connect your account
+
+Start the connection in your AI app. Sign in if asked. With an active Kaldrix session you may go straight to the consent screen, as shown in ChatGPT. Check the company, [choose permissions](#sign-in-to-the-right-company) and select **Allow access** only if you agree. The video stops before approval.
+
+[3. Connect your account](https://github.com/user-attachments/assets/2da8ede9-1129-4c76-a087-49f9cc454a1a)
+
+[Download (WebM, 40 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/login-pl.webm)
 
 <details>
 <summary>Optional Gemini web skill for reviewing files</summary>
@@ -226,16 +261,51 @@ https://api.kaldrix.pl/mcp
 
 ## Filmy krok po kroku
 
-Kliknij ▶, żeby obejrzeć film z polskimi napisami. Nie musisz logować się do GitHuba. Jeśli chcesz zapisać plik WebM, wybierz **Pobierz film**.
+Wybierz ▶, żeby obejrzeć film z polskimi napisami. Nie musisz logować się do GitHuba. Jeśli chcesz zapisać plik WebM, wybierz **Pobierz film**.
 
-| Film | Co zrobić |
-| --- | --- |
-| [1. Zacznij w Kaldrix](https://github.com/user-attachments/assets/f67b31f9-837f-4c01-9f2f-56282e55615e) | **1. Zacznij w Kaldrix**<br>Wybierz **Ustawienia → Firma → [Serwer MCP](https://app.kaldrix.pl/settings/mcp) → Połączenie**. Sprawdź dostęp dla firmy. Jeśli jest wyłączony, osoba z pełnym dostępem do ustawień firmy klika **Włącz serwer MCP** i potwierdza zmianę. W sekcji **Jak się połączyć** wybierz ChatGPT lub Claude.<br>[Pobierz film](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-pl.webm) |
-| [2A. Dodaj do ChatGPT](https://github.com/user-attachments/assets/98066ad9-8eca-476c-a8b1-2fbb6f0998bf) | **2A. Dodaj do ChatGPT**<br>Pobierz [kaldrix-chatgpt.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-chatgpt.zip). We [wtyczkach ChatGPT](https://chatgpt.com/plugins) wybierz **Dodaj → Prześlij archiwum wtyczki** (Add ZIP file). Wskaż ZIP i kliknij **Dodaj wtyczkę**. Jeśli ChatGPT zapyta o adres, wpisz `https://api.kaldrix.pl/mcp`.<br>[Pobierz film](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/chatgpt-pl.webm) |
-| [2B. Dodaj do Claude](https://github.com/user-attachments/assets/bf5e45f3-d4bc-4e3d-b857-90e3c395403d) | **2B. Dodaj do Claude**<br>Pobierz [kaldrix-claude.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-claude.zip). We [wtyczkach Claude](https://claude.ai/plugins) wybierz **Add → Upload plugin → browse**. Wskaż ZIP, sprawdź podgląd i kliknij **Upload**. W sekcji **Connectors** połącz Kaldrix.<br>[Pobierz film](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/claude-pl.webm) |
-| [3. Połącz konto](https://github.com/user-attachments/assets/2da8ede9-1129-4c76-a087-49f9cc454a1a) | **3. Połącz konto**<br>Rozpocznij połączenie w narzędziu AI. Zaloguj się, jeśli Kaldrix o to poprosi. Przy aktywnej sesji od razu zobaczysz ekran zgody, tak jak na filmie z ChatGPT. Sprawdź firmę i [wybierz uprawnienia](#zaloguj-się-do-właściwej-firmy). Jeśli się zgadzasz, kliknij **Zezwól na dostęp**. Nagranie kończy się przed zatwierdzeniem.<br>[Pobierz film](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/login-pl.webm) |
+[1. Kaldrix](#film-kaldrix) · [2A. ChatGPT](#film-chatgpt) · [2B. Claude](#film-claude) · [3. Uprawnienia](#film-permissions)
 
-**Wybierz krok 2A albo 2B.** Do czasu publikacji w katalogach skorzystaj z powyższych linków lub przycisku w Kaldrix. Przycisk **Pobierz ZIP i otwórz…** rozpocznie pobieranie z GitHuba i otworzy wtyczki w nowej karcie. Wgraj tam cały ZIP z folderu Pobrane bez rozpakowywania. Jeśli na Twoim koncie brakuje tej opcji, sprawdź [inne sposoby połączenia](#wybierz-narzędzie-ai).
+**Wybierz krok 2A albo 2B.** Do czasu publikacji w katalogach skorzystaj z linków poniżej lub przycisku w Kaldrix. Przycisk **Pobierz ZIP i otwórz…** rozpocznie pobieranie z GitHuba i otworzy wtyczki w nowej karcie. Wgraj tam cały ZIP z folderu Pobrane bez rozpakowywania. Jeśli na Twoim koncie brakuje tej opcji, sprawdź [inne sposoby połączenia](#wybierz-narzędzie-ai).
+
+<a name="film-kaldrix"></a>
+
+### 1. Zacznij w Kaldrix
+
+Wybierz **Ustawienia → Firma → [Serwer MCP](https://app.kaldrix.pl/settings/mcp) → Połączenie**. Sprawdź dostęp dla firmy. Jeśli jest wyłączony, osoba z pełnym dostępem do ustawień firmy klika **Włącz serwer MCP** i potwierdza zmianę. W sekcji **Jak się połączyć** wybierz ChatGPT lub Claude.
+
+[1. Zacznij w Kaldrix](https://github.com/user-attachments/assets/f67b31f9-837f-4c01-9f2f-56282e55615e)
+
+[Pobierz film (WebM, 38 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/kaldrix-pl.webm)
+
+<a name="film-chatgpt"></a>
+
+### 2A. Dodaj do ChatGPT
+
+Pobierz [kaldrix-chatgpt.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-chatgpt.zip). We [wtyczkach ChatGPT](https://chatgpt.com/plugins) wybierz **Dodaj → Prześlij archiwum wtyczki** (Add ZIP file). Wskaż ZIP i kliknij **Dodaj wtyczkę**. Jeśli ChatGPT zapyta o adres, wpisz `https://api.kaldrix.pl/mcp`.
+
+[2A. Dodaj do ChatGPT](https://github.com/user-attachments/assets/98066ad9-8eca-476c-a8b1-2fbb6f0998bf)
+
+[Pobierz film (WebM, 28 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/chatgpt-pl.webm)
+
+<a name="film-claude"></a>
+
+### 2B. Dodaj do Claude
+
+Pobierz [kaldrix-claude.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-claude.zip). We [wtyczkach Claude](https://claude.ai/plugins) wybierz **Add → Upload plugin → browse**. Wskaż ZIP, sprawdź podgląd i kliknij **Upload**. W sekcji **Connectors** połącz Kaldrix.
+
+[2B. Dodaj do Claude](https://github.com/user-attachments/assets/bf5e45f3-d4bc-4e3d-b857-90e3c395403d)
+
+[Pobierz film (WebM, 30 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/claude-pl.webm)
+
+<a name="film-permissions"></a>
+
+### 3. Połącz konto
+
+Rozpocznij połączenie w narzędziu AI. Zaloguj się, jeśli Kaldrix o to poprosi. Przy aktywnej sesji od razu zobaczysz ekran zgody, tak jak na filmie z ChatGPT. Sprawdź firmę i [wybierz uprawnienia](#zaloguj-się-do-właściwej-firmy). Jeśli się zgadzasz, kliknij **Zezwól na dostęp**. Nagranie kończy się przed zatwierdzeniem.
+
+[3. Połącz konto](https://github.com/user-attachments/assets/2da8ede9-1129-4c76-a087-49f9cc454a1a)
+
+[Pobierz film (WebM, 40 s)](https://github.com/soft-yoo/kaldrix-mcp-plugins/raw/7ee76f93fc31b7f6856ee53a41ae6f10c6c58cde/guides/login-pl.webm)
 
 <details>
 <summary>Opcjonalna umiejętność Gemini do sprawdzania plików w przeglądarce</summary>
