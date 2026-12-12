@@ -1,14 +1,24 @@
 # Kaldrix 3D Construction & Cost Estimation: MCP plugins for AI assistants
 
-[English](#kaldrix-3d-construction--cost-estimation-mcp-plugins-for-ai-assistants) · [Setup videos](#setup-videos) · [Polski](#pluginy-kaldrix-dla-asystentów-ai) · [Filmy krok po kroku](#filmy-krok-po-kroku)
+[English](#kaldrix-3d-construction--cost-estimation-mcp-plugins-for-ai-assistants) · [Polski](#pluginy-kaldrix-dla-asystentów-ai) · [Filmy po polsku](#filmy-krok-po-kroku)
 
-**How much does the roof cost?** If the estimate is in [Kaldrix](https://kaldrix.pl/en.html), ask your AI assistant. Start with the server address. You can try it without downloading a file.
+## Where to find things in Kaldrix
 
-1. [Enable the MCP server in Kaldrix](#set-up-your-company-in-kaldrix) or ask the person who manages your company account.
-2. Choose your app and follow its instructions.
-   - **Connect by address** · [ChatGPT in a browser](#chatgpt-web) · [Claude on the web, Desktop or Cowork](#claude-claude-desktop-and-cowork) · [Other apps](#manual-mcp-connection)
-   - **Optional plugin** · [Claude Code](#claude-code) · [Codex](#codex) · [Gemini CLI](#gemini-cli)
-3. Sign in to Kaldrix from your AI app. Choose your company and allow read access.
+[Read the MCP guide on kaldrix.pl](https://kaldrix.pl/help/mcp-connection) · [Open MCP settings](https://app.kaldrix.pl/settings/mcp) · [Watch the videos](#setup-videos)
+
+**First connection?** [Enable MCP for your company](#set-up-your-company-in-kaldrix), then choose [ChatGPT](#video-chatgpt), [Claude](#video-claude) or [another tool](#choose-your-ai-tool). For a first test, [allow read access only](https://kaldrix.pl/help/mcp-connection#scenario-2-connect-the-agent-with-read-access-only).
+
+Sign in to [app.kaldrix.pl](https://app.kaldrix.pl/), select your company and go to **Settings → Company → MCP server**. Each link below opens the corresponding tab.
+
+| Tab | What you can do |
+| --- | --- |
+| [Connection](https://app.kaldrix.pl/settings/mcp) | Enable MCP, copy the server address or choose your AI tool. |
+| [MCP clients](https://app.kaldrix.pl/settings/mcp?tab=clients) | See connected tools. Expand **Manage my connections** to disconnect one. |
+| [Live](https://app.kaldrix.pl/settings/mcp?tab=live) | Follow operations as your assistant works. |
+| [History](https://app.kaldrix.pl/settings/mcp?tab=history) | Check what the assistant did, when it ran and whether it succeeded. |
+| [Usage](https://app.kaldrix.pl/settings/mcp?tab=usage) | Check your daily limit. This tab requires access to both billing and usage. |
+
+[Download a plugin](https://kaldrix.pl/integrations.html#mcp-plugins) · [Update a plugin](#how-to-update) · [Troubleshoot a connection](https://kaldrix.pl/help/mcp-connection#if-the-connection-does-not-work)
 
 **Server address** — copy it when your app asks for it.
 
@@ -212,9 +222,9 @@ If your assistant is missing a new feature, check how you connected. Installing 
 
 1. If asked, sign in on the Kaldrix page opened by your AI tool using your own account. If you use a password, first use **My Profile → Security → Turn on the phone code** in Kaldrix to set up an authenticator app on your phone. Google sign-in skips the extra Kaldrix code.
 2. On the consent screen, check the selected company and the requested access. To try the examples with read-only access, select **Read** in the areas you want to use and clear **Create and edit** and **Delete** wherever they are selected. Confirm with **Allow access** and return to your AI tool.
-3. Open **MCP server → MCP clients** in Kaldrix to manage your connections. If you chose the wrong company, select your tool, choose **Disconnect tool** and reconnect to the right company.
+3. Open [**MCP server → MCP clients**](https://app.kaldrix.pl/settings/mcp?tab=clients) and expand **Manage my connections**. If you chose the wrong company, select **Disconnect** next to the tool, confirm and reconnect to the right company.
 
-Use **Live** to follow current activity and **History** to review past operations. If you have access to billing and usage, check your daily limit under **Usage**.
+[Return to the list of MCP tabs](#where-to-find-things-in-kaldrix).
 
 The assistant works within the access you grant and the permissions you currently have in the selected company. Available tools also depend on enabled features and usage limits. Changes to company data require an active plan or trial. Turning off AI connections for the company blocks its connected assistants.
 
@@ -243,15 +253,25 @@ Kaldrix reads and saves company data through its MCP server. Your AI provider ca
 
 # Pluginy Kaldrix dla asystentów AI
 
-[English](#kaldrix-3d-construction--cost-estimation-mcp-plugins-for-ai-assistants) · [Setup videos](#setup-videos) · [Polski](#pluginy-kaldrix-dla-asystentów-ai) · [Filmy krok po kroku](#filmy-krok-po-kroku)
+[English](#kaldrix-3d-construction--cost-estimation-mcp-plugins-for-ai-assistants) · [Polski](#pluginy-kaldrix-dla-asystentów-ai)
 
-**Ile kosztuje dach?** Jeśli masz kosztorys w [Kaldrix](https://kaldrix.pl/), możesz o to zapytać swojego asystenta AI. Na początek wystarczy adres serwera. Nie musisz nic pobierać.
+## Gdzie co znaleźć w Kaldrix?
 
-1. [Włącz serwer MCP w Kaldrix](#ustaw-firmę-w-kaldrix) lub poproś o to osobę, która zarządza kontem firmy.
-2. Wybierz swój program i skorzystaj z instrukcji.
-   - **Połączenie przez adres** · [ChatGPT w przeglądarce](#chatgpt-w-przeglądarce) · [Claude w przeglądarce, Desktop lub Cowork](#claude-claude-desktop-i-cowork) · [Inny program](#ręczne-połączenie-mcp)
-   - **Opcjonalna wtyczka** · [Claude Code](#instalacja-w-claude-code) · [Codex](#połączenie-w-codex) · [Gemini CLI](#instalacja-w-gemini-cli)
-3. Rozpocznij logowanie do Kaldrix w wybranym programie. Wybierz firmę i zezwól na odczyt danych.
+[Dokumentacja MCP na kaldrix.pl](https://kaldrix.pl/pomoc/mcp-connection) · [Otwórz ustawienia MCP](https://app.kaldrix.pl/settings/mcp) · [Obejrzyj filmy](#filmy-krok-po-kroku)
+
+**Pierwsze połączenie?** [Włącz MCP dla firmy](#ustaw-firmę-w-kaldrix), a potem wybierz [ChatGPT](#film-chatgpt), [Claude](#film-claude) lub [inne narzędzie](#wybierz-narzędzie-ai). Na próbę [zezwól tylko na odczyt](https://kaldrix.pl/pomoc/mcp-connection#scenariusz-2-połacz-agenta-i-wybierz-tylko-odczyt).
+
+Zaloguj się do [app.kaldrix.pl](https://app.kaldrix.pl/), wybierz firmę i przejdź do **Ustawienia → Firma → Serwer MCP**. Kliknij nazwę zakładki w tabeli, żeby otworzyć ją w aplikacji.
+
+| Zakładka | Co tu zrobisz |
+| --- | --- |
+| [Połączenie](https://app.kaldrix.pl/settings/mcp) | Włączysz MCP, skopiujesz adres serwera i wybierzesz narzędzie AI. |
+| [Klienci MCP](https://app.kaldrix.pl/settings/mcp?tab=clients) | Sprawdzisz podłączone narzędzia. Aby odłączyć jedno z nich, rozwiń **Zarządzaj moimi połączeniami**. |
+| [Na żywo](https://app.kaldrix.pl/settings/mcp?tab=live) | Zobaczysz, co asystent robi w tej chwili. |
+| [Historia](https://app.kaldrix.pl/settings/mcp?tab=history) | Sprawdzisz, co zrobił asystent, kiedy i z jakim wynikiem. |
+| [Użycie](https://app.kaldrix.pl/settings/mcp?tab=usage) | Sprawdzisz dzienny limit. Ta zakładka wymaga dostępu do rozliczeń i użycia. |
+
+[Pobierz wtyczkę](https://kaldrix.pl/integracje.html#mcp-plugins) · [Zaktualizuj wtyczkę](#jak-zaktualizować-połączenie) · [Rozwiąż problem z połączeniem](https://kaldrix.pl/pomoc/mcp-connection#gdy-połaczenie-nie-działa)
 
 **Adres serwera** — skopiuj go, gdy program o niego poprosi.
 
@@ -451,9 +471,9 @@ Jeśli w narzędziu AI brakuje nowej funkcji, sprawdź sposób połączenia. Zai
 
 1. Jeśli Kaldrix poprosi o logowanie, użyj własnego konta. Jeśli logujesz się hasłem, najpierw wybierz w Kaldrix **Mój profil → Bezpieczeństwo → Włącz kod z telefonu** i skonfiguruj aplikację do kodów. Przy logowaniu przez Google ten dodatkowy kod Kaldrix nie jest potrzebny.
 2. Na ekranie zgody sprawdź firmę i zakres dostępu. Aby wypróbować przykłady z samym odczytem, wybierz **Odczyt** w potrzebnych obszarach i odznacz **Zapis i zmiany** oraz **Usuwanie** tam, gdzie te pola są zaznaczone. Kliknij **Zezwól na dostęp** i wróć do narzędzia AI.
-3. W Kaldrix otwórz **Serwer MCP → Klienci MCP**, aby zarządzać swoimi połączeniami. Jeśli widzisz niewłaściwą firmę, wybierz narzędzie, kliknij **Odłącz narzędzie** i połącz się ponownie z właściwą firmą.
+3. W Kaldrix otwórz [**Serwer MCP → Klienci MCP**](https://app.kaldrix.pl/settings/mcp?tab=clients) i rozwiń **Zarządzaj moimi połączeniami**. Jeśli widzisz niewłaściwą firmę, kliknij **Odłącz** przy narzędziu, potwierdź i połącz się ponownie z właściwą firmą.
 
-Zakładka **Na żywo** pokazuje bieżące działania, a **Historia** wcześniejsze operacje. Jeśli masz dostęp do rozliczeń i użycia, **Użycie** pokaże Ci dzienny limit.
+[Wróć do listy zakładek serwera MCP](#gdzie-co-znaleźć-w-kaldrix).
 
 Asystent korzysta z dostępu, na który zezwolisz, w granicach Twoich aktualnych uprawnień w wybranej firmie. Dostępne narzędzia zależą również od włączonych funkcji i limitu użycia. Zmiany w danych firmy wymagają aktywnego abonamentu lub okresu próbnego. Wyłączenie połączeń AI w firmie blokuje jej połączonych asystentów.
 
