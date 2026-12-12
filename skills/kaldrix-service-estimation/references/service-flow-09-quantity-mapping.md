@@ -18,7 +18,9 @@ manual quantity. Read `kaldrix://estimation/quantity-rules` and use one exact co
   garage at the house) is none of them — wall abutment flashing `SLAB` + `ROOF_WALL_FLASHING_LENGTH` + `MB` with
   `["ROOF"]`; the break between the steep and gentle planes of a mansard roof: `SLAB` + `ROOF_BREAK_LENGTH` + `MB`
   with `["ROOF"]`; the top edge of a shed (single-slope) roof is not a ridge — top edge flashing `SLAB` +
-  `ROOF_TOP_EDGE_LENGTH` + `MB` with `["ROOF"]`; flat roof parapet coping `SLAB` + `ROOF_PARAPET_LENGTH` + `MB` and soffit lining under the eaves
+  `ROOF_TOP_EDGE_LENGTH` + `MB` with `["ROOF"]`; snow guards `SLAB` + `ROOF_SNOW_GUARD_LENGTH` + `MB` and the eaves comb
+  `SLAB` + `ROOF_EAVE_COMB_LENGTH` + `MB`, both with `["ROOF"]`, are 0 until the roof option is switched on
+  (`set_roof_accessories`) — never bind them to `ROOF_EAVE_LENGTH`, the drip edge already uses it; flat roof parapet coping `SLAB` + `ROOF_PARAPET_LENGTH` + `MB` and soffit lining under the eaves
   and gable overhang `SLAB` + `ROOF_SOFFIT_AREA` + `M2`, both with `["ROOF"]` (parapet walls are counted by the
   `WALL_*` rules);
 - layered build-ups (walls/slabs with `buildUpId`, see `list_build_ups`): plasterboard on timber-frame walls

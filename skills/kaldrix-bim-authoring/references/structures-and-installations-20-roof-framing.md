@@ -25,7 +25,8 @@ stay available with project access; saved framing reads retain existing model da
      and counter battens (`FRAMING_ROLE_LENGTH`, services filtered to roles `BATTEN` / `COUNTER_BATTEN`), not in roof
      timber volume or piece count.
    - Fascia boards on eaves and barge boards on gable edges 2.5×20 (`fasciaBoards`, default on): roles `FASCIA` /
-     `BARGE_BOARD`, level `COVERING`, priced in metres ("Deska czołowa i wiatrowa").
+     `BARGE_BOARD`, level `COVERING`, priced in metres ("Deska czołowa i wiatrowa"). None along the face of a higher
+     wall (a lean-to against the house): that edge is a wall flashing (`ROOF_WALL_FLASHING_LENGTH`).
    - Geometry: rafters evenly spaced (≤ `mainSpacing`), outermost beside the barge board; opposite rafters meet in the
      vertical plane under the ridge; jack rafters end at the side of the hip / valley rafter; wall plates sit on the
      wall crown (outer edge flush with the wall face) and extend under the outermost rafter of a gable overhang; a shed
