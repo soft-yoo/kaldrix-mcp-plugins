@@ -18,7 +18,7 @@
 - A **connector** links your AI app to that server. ChatGPT calls a connection by address a plugin, too.
 - A **skill** guides the assistant through a task step by step. The **Kaldrix plugin** bundles the connection settings with five skills for reviewing projects, checking estimates, pricing services, managing construction work and modelling buildings.
 - An **extension** adds features to an app. You can already install Kaldrix as a Gemini CLI extension.
-- An **agent** can choose tools and use them in sequence to complete a task. Today you give the task to your connected assistant. We’re developing more extensions and autonomous agents so you can assign tasks directly in Kaldrix.
+- An **agent** can choose tools and use them in sequence to complete a task. Give the task to your connected assistant. In Kaldrix, **Tools → Agents** shows a preview marked **In testing**. You can’t assign tasks there yet, even with MCP enabled.
 
 We are working on listings in the official AI marketplaces. Each provider will make its listing available after approval. You can connect now using the steps below.
 
@@ -28,9 +28,11 @@ We are working on listings in the official AI marketplaces. Each provider will m
 
 ## Set up your company in Kaldrix
 
-1. Sign in to [Kaldrix](https://app.kaldrix.pl/ai) and select the company you want to connect. Check that the **AI** feature is on in **Subscription → Features**. If it is off, ask the company owner to check the plan and enable it.
-2. Open **Company settings → MCP server** or select **MCP server** on the [Agents](https://app.kaldrix.pl/ai) page. In older versions, use **Agents → Add an agent → Connectors**. If connections are off, ask someone with full access to **Company details and settings** to enable them and confirm the change for the company.
-3. Choose your AI tool. If it asks for a server URL, use **Copy address** in Kaldrix. The public Kaldrix address is `https://api.kaldrix.pl/mcp`.
+1. Sign in to [Kaldrix](https://app.kaldrix.pl/) and select the company you want to connect. Check that the **AI** feature is on in **Subscription → Features**. If it is off, ask the company owner to check the plan and enable it.
+2. Open [**Tools → MCP server**](https://app.kaldrix.pl/settings/mcp) or **Company settings → MCP server**. Select **Connection**. If connections are off, ask someone with full access to **Company details and settings** to enable them and confirm the change for the company.
+3. Choose your AI tool to see connection instructions and available plugins. If it asks for a server URL, use **Copy address** in Kaldrix. The public Kaldrix address is `https://api.kaldrix.pl/mcp`.
+
+**Older versions of Kaldrix** used **Agents → Add an agent → Connectors**.
 
 ## Choose your AI tool
 
@@ -122,7 +124,9 @@ If your assistant is missing a new feature, check how you connected. Installing 
 
 1. Sign in on the Kaldrix page opened by your AI tool, using your own account. If you use a password, first use **My Profile → Security → Turn on the phone code** in Kaldrix to set up an authenticator app on your phone. Google sign-in skips the extra Kaldrix code.
 2. On the consent screen, check the selected company and the requested access. To try the examples with read-only access, select **Read** in the areas you want to use and clear **Create and edit** and **Delete** wherever they are selected. Confirm with **Allow access** and return to your AI tool.
-3. In Kaldrix, check the list of connected assistants. If you chose the wrong company, disconnect that assistant and connect again with the correct company.
+3. Open **MCP server → MCP clients** in Kaldrix to manage your connections. If you chose the wrong company, select your tool, choose **Disconnect tool** and reconnect to the right company.
+
+Use **Live** to follow current activity and **History** to review past operations. If you have access to billing and usage, check your daily limit under **Usage**.
 
 The assistant works within the access you grant and the permissions you currently have in the selected company. Available tools also depend on enabled features and usage limits. Changes to company data require an active plan or trial. Turning off AI connections for the company blocks its connected assistants.
 
@@ -165,7 +169,7 @@ Kaldrix reads and saves company data through its MCP server. Your AI provider ca
 - **Konektor** łączy Twoją aplikację AI z serwerem. W ChatGPT nazwę „plugin” zobaczysz też przy połączeniu przez adres.
 - **Skill** to instrukcja, która prowadzi asystenta przez zadanie krok po kroku. **Wtyczka Kaldrix** (plugin) zawiera ustawienia połączenia i pięć takich instrukcji. Pomagają sprawdzić stan projektu, przejrzeć kosztorys, wycenić usługi, prowadzić budowę i tworzyć model budynku.
 - **Rozszerzenie** dodaje funkcje do programu. Już dziś możesz zainstalować Kaldrix jako rozszerzenie Gemini CLI.
-- **Agent** potrafi dobrać narzędzia i wykonać kolejne kroki zadania. Dziś zlecasz pracę asystentowi w swoim narzędziu AI. Pracujemy nad kolejnymi rozszerzeniami i samodzielnymi agentami, którym zlecisz zadania bezpośrednio w aplikacji Kaldrix.
+- **Agent** potrafi dobrać narzędzia i wykonać kolejne kroki zadania. Zleć zadanie asystentowi w podłączonym narzędziu AI. W Kaldrix wybierz **Narzędzia → Agenci**. Zobaczysz zapowiedź **W trakcie testów**. Nie możesz tam jeszcze zlecać zadań, nawet po włączeniu MCP.
 
 Pracujemy nad publikacją konektorów w oficjalnych katalogach narzędzi AI. Pojawią się w nich po akceptacji przez dostawców. Już teraz możesz skorzystać z poniższych instrukcji.
 
@@ -173,9 +177,11 @@ Pracujemy nad publikacją konektorów w oficjalnych katalogach narzędzi AI. Poj
 
 ## Ustaw firmę w Kaldrix
 
-1. Zaloguj się do [Kaldrix](https://app.kaldrix.pl/ai) i wybierz firmę, którą chcesz połączyć. Sprawdź w **Subskrypcja → Funkcje**, czy moduł **AI** jest włączony. Jeśli jest wyłączony, poproś właściciela firmy o sprawdzenie planu i włączenie modułu.
-2. Otwórz **Ustawienia firmy → Serwer MCP** lub wybierz **Serwer MCP** na stronie [Agenci](https://app.kaldrix.pl/ai). W starszych wersjach wybierz **Agenci → Dodaj agenta → Konektory**. Jeśli połączenia są wyłączone, poproś osobę z pełnym dostępem do **Danych i ustawień firmy** o ich włączenie i potwierdzenie zmiany dla całej firmy.
-3. Wybierz narzędzie AI. Jeśli poprosi o adres serwera, użyj przycisku **Kopiuj adres** w Kaldrix. Publiczny adres Kaldrix to `https://api.kaldrix.pl/mcp`.
+1. Zaloguj się do [Kaldrix](https://app.kaldrix.pl/) i wybierz firmę, którą chcesz połączyć. Sprawdź w **Subskrypcja → Funkcje**, czy moduł **AI** jest włączony. Jeśli jest wyłączony, poproś właściciela firmy o sprawdzenie planu i włączenie modułu.
+2. Wybierz [**Narzędzia → Serwer MCP**](https://app.kaldrix.pl/settings/mcp) lub **Ustawienia firmy → Serwer MCP**. Otwórz zakładkę **Połączenie**. Jeśli połączenia są wyłączone, poproś osobę z pełnym dostępem do **Danych i ustawień firmy** o ich włączenie i potwierdzenie zmiany dla całej firmy.
+3. Wybierz narzędzie AI, aby zobaczyć instrukcje połączenia i dostępne wtyczki. Jeśli poprosi o adres serwera, użyj przycisku **Kopiuj adres** w Kaldrix. Publiczny adres Kaldrix to `https://api.kaldrix.pl/mcp`.
+
+**W starszych wersjach Kaldrix** wybierz **Agenci → Dodaj agenta → Konektory**.
 
 ## Wybierz narzędzie AI
 
@@ -263,7 +269,9 @@ Jeśli w narzędziu AI brakuje nowej funkcji, sprawdź sposób połączenia. Zai
 
 1. Na stronie Kaldrix otwartej przez narzędzie AI zaloguj się na własne konto. Jeśli logujesz się hasłem, najpierw wybierz w Kaldrix **Mój profil → Bezpieczeństwo → Włącz kod z telefonu** i skonfiguruj aplikację do kodów. Przy logowaniu przez Google ten dodatkowy kod Kaldrix nie jest potrzebny.
 2. Na ekranie zgody sprawdź firmę i zakres dostępu. Aby wypróbować przykłady z samym odczytem, wybierz **Odczyt** w potrzebnych obszarach i odznacz **Zapis i zmiany** oraz **Usuwanie** tam, gdzie te pola są zaznaczone. Kliknij **Zezwól na dostęp** i wróć do narzędzia AI.
-3. W Kaldrix sprawdź listę połączonych asystentów. Jeśli przez pomyłkę wybierzesz inną firmę, odłącz tego asystenta i ponów połączenie z właściwą firmą.
+3. W Kaldrix otwórz **Serwer MCP → Klienci MCP**, aby zarządzać swoimi połączeniami. Jeśli widzisz niewłaściwą firmę, wybierz narzędzie, kliknij **Odłącz narzędzie** i połącz się ponownie z właściwą firmą.
+
+Zakładka **Na żywo** pokazuje bieżące działania, a **Historia** wcześniejsze operacje. Jeśli masz dostęp do rozliczeń i użycia, **Użycie** pokaże Ci dzienny limit.
 
 Asystent korzysta z dostępu, na który zezwolisz, w granicach Twoich aktualnych uprawnień w wybranej firmie. Dostępne narzędzia zależą również od włączonych funkcji i limitu użycia. Zmiany w danych firmy wymagają aktywnego abonamentu lub okresu próbnego. Wyłączenie połączeń AI w firmie blokuje jej połączonych asystentów.
 
