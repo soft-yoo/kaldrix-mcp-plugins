@@ -2,29 +2,50 @@
 
 [English](#kaldrix-3d-construction--cost-estimation-mcp-plugins-for-ai-assistants) · [Polski](#pluginy-kaldrix-dla-asystentów-ai)
 
-[Kaldrix](https://kaldrix.pl/en.html) helps construction teams manage projects, model buildings in 3D and prepare estimates.
+**How much does the roof cost?** If the estimate is in [Kaldrix](https://kaldrix.pl/en.html), ask your AI assistant. Start with the server address. You can try it without downloading a file.
+
+1. [Enable the MCP server in Kaldrix](#set-up-your-company-in-kaldrix) or ask the person who manages your company account.
+2. Choose your app and follow its instructions.
+   - **Connect by address** · [ChatGPT in a browser](#chatgpt-web) · [Claude on the web, Desktop or Cowork](#claude-claude-desktop-and-cowork) · [Other apps](#manual-mcp-connection)
+   - **Optional plugin** · [Claude Code](#claude-code) · [Codex](#codex) · [Gemini CLI](#gemini-cli)
+3. Sign in to Kaldrix from your AI app. Choose your company and allow read access.
+
+**Server address** — copy it when your app asks for it.
+
+```text
+https://api.kaldrix.pl/mcp
+```
+
+**Check the connection.** Replace Oak House with your project name.
+
+> How much does the roof cost in the Oak House estimate? Tell me which estimate you used. Don’t change anything.
+
+If the assistant can’t find the estimate, check the project name, [selected company and access to prices](#sign-in-to-the-right-company).
+
+<a name="quick-start"></a>
 
 ## When is a connection enough?
 
-**To check an amount**, connect your AI app to the Kaldrix MCP server at `https://api.kaldrix.pl/mcp`. Sign in to Kaldrix with OAuth, choose your company and grant read access. You can now ask “What’s the gross total on the current estimate for Oak House?” You can skip the ZIP file.
+- **MCP server · Start here.** Ask about a figure or a date. Your assistant can read the project details you give it access to.
+- **Plugin · Optional.** Install it later for work that takes several steps. Try “Break down the roof cost into materials and labour. Flag missing prices.” The plugin gives the assistant instructions for checking the estimate. It grants no extra access.
+- **Kaldrix agents · In testing.** In the future you’ll be able to ask for a roofing quote directly in Kaldrix. For now, ask in your connected AI app.
 
-**To review the estimate before sending an offer**, the Kaldrix plugin can guide your assistant step by step. Try “Check the totals on the Oak House estimate and explain any warnings. Don’t change or send anything.” The assistant finds the project, asks which estimate to use if several match, then checks the amounts and warnings. Without access to prices, the assistant should flag any checks it couldn’t run. The plugin uses the same MCP server and grants no extra access.
+[Choose a download](#choose-your-ai-tool) · [More examples](#try-it-on-your-own-projects) · [Updates](#how-to-update)
 
-**What should I download?** In ChatGPT on the web or Claude, add the Kaldrix server address. For Claude Code, Gemini CLI or Codex, [choose your tool](#choose-your-ai-tool) for installation steps and optional downloads.
+<a name="what-the-terms-mean"></a>
 
-### What the terms mean
+<details>
+<summary>What the terms mean</summary>
 
-- **MCP** (Model Context Protocol) is the standard your AI app uses to talk to Kaldrix. The **Kaldrix MCP server** provides **MCP tools**. Each tool handles one action, such as listing the estimates for a project.
-- A **connector** links your AI app to that server. ChatGPT calls a connection by address a plugin, too.
-- A **skill** guides the assistant through a task step by step. The **Kaldrix plugin** bundles the connection settings with five skills for reviewing projects, checking estimates, pricing services, managing construction work and modelling buildings.
-- An **extension** adds features to an app. You can already install Kaldrix as a Gemini CLI extension.
-- An **agent** can choose tools and use them in sequence to complete a task. Give the task to your connected assistant. In Kaldrix, **Tools → Agents** shows a preview marked **In testing**. You can’t assign tasks there yet, even with MCP enabled.
+**MCP** is how your AI app communicates with Kaldrix. The **connector** saves the connection in that app. Each **tool** handles one action, such as listing the estimates for a project.
 
-We are working on listings in the official AI marketplaces. Each provider will make its listing available after approval. You can connect now using the steps below.
+A **skill** is a set of instructions for a task. The plugin includes the connection settings and five skills for reviewing projects, checking estimates, pricing services, managing construction work and modelling buildings. In Gemini CLI you install these as an **extension**.
 
-[Downloads](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest) · [Updates](#how-to-update) · [Example requests](#try-it-on-your-own-projects)
+</details>
 
-[![M8ven Score](https://m8ven.ai/badge/mcp/soft-yoo-kaldrix-mcp-plugins-xzklay)](https://m8ven.ai/mcp/soft-yoo-kaldrix-mcp-plugins-xzklay?s=readme)
+<a name="before-you-start"></a>
+
+<a name="enable-ai-connections-in-kaldrix-first"></a>
 
 ## Set up your company in Kaldrix
 
@@ -34,11 +55,15 @@ We are working on listings in the official AI marketplaces. Each provider will m
 
 **Older versions of Kaldrix** used **Agents → Add an agent → Connectors**.
 
+<a name="download-and-install"></a>
+
 ## Choose your AI tool
 
-The ZIPs contain connection settings and instructions that help your assistant work with Kaldrix. Your company data stays out of the download. You sign in and choose the company when you connect. If you use an install command below, it downloads the package for you.
+We’re working on getting Kaldrix listed in official AI app directories. You can connect now using the steps below.
 
-On GitHub, use the named files under **Releases → Assets**. The green **Code → Download ZIP** button downloads a copy of the repository.
+**ChatGPT in a browser and Claude on the web or desktop only need the address.** The file named `kaldrix-chatgpt.zip` is for Codex. If you run an install command, it downloads the package for you.
+
+For a manual download, use a link in the table. The green **Code → Download ZIP** button gives you the whole repository. None of the packages contain your company data.
 
 | AI tool | How to connect | Package |
 | --- | --- | --- |
@@ -78,6 +103,8 @@ If you want the bundled Kaldrix instructions, extract `kaldrix-chatgpt.zip` and 
 
 <a name="claude"></a>
 
+<a name="claude-code-terminal"></a>
+
 ### Claude Code
 
 With Claude Code installed, run both commands in a terminal:
@@ -88,6 +115,8 @@ claude plugin install kaldrixprod@kaldrix
 ```
 
 Open a new Claude Code session, enter `/mcp` and choose the Kaldrix server to sign in. To connect by address instead of installing the plugin, run `claude mcp add --transport http kaldrix https://api.kaldrix.pl/mcp` and use the same `/mcp` sign-in. [Claude Code plugin guide](https://code.claude.com/docs/en/plugins/install) · [Claude Code MCP guide](https://code.claude.com/docs/en/mcp)
+
+<a name="claudeai-claude-desktop-and-cowork"></a>
 
 ### Claude, Claude Desktop and Cowork
 
@@ -130,6 +159,10 @@ Use **Live** to follow current activity and **History** to review past operation
 
 The assistant works within the access you grant and the permissions you currently have in the selected company. Available tools also depend on enabled features and usage limits. Changes to company data require an active plan or trial. Turning off AI connections for the company blocks its connected assistants.
 
+<a name="try-asking"></a>
+
+<a name="what-you-can-do"></a>
+
 ## Try it on your own projects
 
 Replace `Oak House` with a project you can access. Pick the Kaldrix plugin or connector in your AI tool if the tool asks which connection to use.
@@ -153,27 +186,48 @@ Kaldrix reads and saves company data through its MCP server. Your AI provider ca
 
 [English](#kaldrix-3d-construction--cost-estimation-mcp-plugins-for-ai-assistants) · [Polski](#pluginy-kaldrix-dla-asystentów-ai)
 
-[Kaldrix](https://kaldrix.pl/) pomaga firmom budowlanym prowadzić projekty, modelować budynki w 3D i przygotowywać kosztorysy.
+**Ile kosztuje dach?** Jeśli masz kosztorys w [Kaldrix](https://kaldrix.pl/), możesz o to zapytać swojego asystenta AI. Na początek wystarczy adres serwera. Nie musisz nic pobierać.
+
+1. [Włącz serwer MCP w Kaldrix](#ustaw-firmę-w-kaldrix) lub poproś o to osobę, która zarządza kontem firmy.
+2. Wybierz swój program i skorzystaj z instrukcji.
+   - **Połączenie przez adres** · [ChatGPT w przeglądarce](#chatgpt-w-przeglądarce) · [Claude w przeglądarce, Desktop lub Cowork](#claude-claude-desktop-i-cowork) · [Inny program](#ręczne-połączenie-mcp)
+   - **Opcjonalna wtyczka** · [Claude Code](#instalacja-w-claude-code) · [Codex](#połączenie-w-codex) · [Gemini CLI](#instalacja-w-gemini-cli)
+3. Rozpocznij logowanie do Kaldrix w wybranym programie. Wybierz firmę i zezwól na odczyt danych.
+
+**Adres serwera** — skopiuj go, gdy program o niego poprosi.
+
+```text
+https://api.kaldrix.pl/mcp
+```
+
+**Sprawdź połączenie.** Zamiast „Dom przy Dębowej” wpisz nazwę swojego projektu.
+
+> Ile kosztuje dach w projekcie Dom przy Dębowej? Podaj też nazwę kosztorysu, z którego bierzesz kwotę. Niczego nie zmieniaj.
+
+Jeśli asystent nie widzi kosztorysu, sprawdź nazwę projektu, [wybraną firmę i dostęp do cen](#zaloguj-się-do-właściwej-firmy).
 
 ## Kiedy wystarczy samo połączenie?
 
-**Chcesz sprawdzić kwotę?** Połącz swoje narzędzie AI z serwerem MCP Kaldrix pod adresem `https://api.kaldrix.pl/mcp`. Zaloguj się do Kaldrix przez OAuth, wybierz firmę i zezwól na odczyt danych. Poproś „Podaj kwotę brutto z aktualnego kosztorysu projektu Dom przy Dębowej”. Nie musisz pobierać pliku ZIP.
+- **Serwer MCP · Na początek.** Zapytaj o kwotę lub termin. Asystent sprawdzi dane projektu, do których dajesz mu dostęp.
+- **Wtyczka · Opcjonalnie.** Możesz ją doinstalować później. Przydaje się przy pracy w kilku krokach. Poproś „Rozpisz koszt dachu na materiały i robociznę. Wskaż pozycje bez ceny”. Wtyczka podpowiada asystentowi, jak sprawdzić kosztorys. Nie zwiększa jego uprawnień.
+- **Agenci w Kaldrix · W testach.** W przyszłości zlecisz przygotowanie oferty na dach bezpośrednio w Kaldrix. Na razie wpisuj polecenia w połączonym programie AI.
 
-**Chcesz sprawdzić kosztorys przed wysłaniem oferty?** Wtyczka Kaldrix podpowiada asystentowi, co zrobić krok po kroku. Poproś „Sprawdź kwoty w kosztorysie projektu Dom przy Dębowej i wyjaśnij ostrzeżenia. Niczego nie zmieniaj ani nie wysyłaj”. Asystent znajdzie projekt, a jeśli pasuje kilka kosztorysów, zapyta, który wybrać. Potem sprawdzi kwoty i ostrzeżenia. Jeśli nie ma dostępu do cen, powinien wskazać, czego nie udało się sprawdzić. Wtyczka korzysta z tego samego serwera MCP i nie zwiększa uprawnień.
+[Co pobrać](#wybierz-narzędzie-ai) · [Więcej przykładów](#wypróbuj-na-swoich-projektach) · [Aktualizacje](#jak-zaktualizować-połączenie)
 
-**Co pobrać?** W ChatGPT w przeglądarce i w Claude wystarczy adres serwera Kaldrix. Jeśli używasz Claude Code, Gemini CLI lub Codexa, [wybierz swoje narzędzie](#wybierz-narzędzie-ai) i sprawdź sposób instalacji.
+<a name="co-oznaczają-te-nazwy"></a>
 
-### Co oznaczają te nazwy?
+<details>
+<summary>Co oznaczają te nazwy?</summary>
 
-- **MCP** (Model Context Protocol) to standard, dzięki któremu aplikacja AI może porozumieć się z Kaldrix. **Serwer MCP Kaldrix** udostępnia **narzędzia MCP**. Każde służy do jednej czynności, np. wyświetlenia listy kosztorysów projektu.
-- **Konektor** łączy Twoją aplikację AI z serwerem. W ChatGPT nazwę „plugin” zobaczysz też przy połączeniu przez adres.
-- **Skill** to instrukcja, która prowadzi asystenta przez zadanie krok po kroku. **Wtyczka Kaldrix** (plugin) zawiera ustawienia połączenia i pięć takich instrukcji. Pomagają sprawdzić stan projektu, przejrzeć kosztorys, wycenić usługi, prowadzić budowę i tworzyć model budynku.
-- **Rozszerzenie** dodaje funkcje do programu. Już dziś możesz zainstalować Kaldrix jako rozszerzenie Gemini CLI.
-- **Agent** potrafi dobrać narzędzia i wykonać kolejne kroki zadania. Zleć zadanie asystentowi w podłączonym narzędziu AI. W Kaldrix wybierz **Narzędzia → Agenci**. Zobaczysz zapowiedź **W trakcie testów**. Nie możesz tam jeszcze zlecać zadań, nawet po włączeniu MCP.
+**MCP** to sposób, w jaki program AI porozumiewa się z Kaldrix. **Konektor** to połączenie zapisane w tym programie. Każde **narzędzie** służy do jednej czynności, np. wyświetlenia kosztorysów projektu.
 
-Pracujemy nad publikacją konektorów w oficjalnych katalogach narzędzi AI. Pojawią się w nich po akceptacji przez dostawców. Już teraz możesz skorzystać z poniższych instrukcji.
+**Skill** to instrukcja wykonania zadania. **Wtyczka** (plugin) zawiera ustawienia połączenia i pięć takich instrukcji. Pomagają sprawdzić stan projektu, przejrzeć kosztorys, wycenić usługi, prowadzić budowę i tworzyć model budynku. W Gemini CLI instalujesz je jako **rozszerzenie**.
 
-[Paczki do pobrania](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest) · [Aktualizacje](#jak-zaktualizować-połączenie) · [Przykładowe polecenia](#wypróbuj-na-swoich-projektach)
+</details>
+
+<a name="zanim-zaczniesz"></a>
+
+<a name="najpierw-włącz-połączenia-ai-w-kaldrix"></a>
 
 ## Ustaw firmę w Kaldrix
 
@@ -183,11 +237,15 @@ Pracujemy nad publikacją konektorów w oficjalnych katalogach narzędzi AI. Poj
 
 **W starszych wersjach Kaldrix** wybierz **Agenci → Dodaj agenta → Konektory**.
 
+<a name="pobieranie-i-instalacja"></a>
+
 ## Wybierz narzędzie AI
 
-Paczka ZIP zawiera ustawienia połączenia i instrukcje, które pomagają asystentowi pracować z Kaldrix. Nie zawiera danych Twojej firmy. Przy łączeniu zalogujesz się i wybierzesz firmę. Jeśli użyjesz polecenia instalacji z tej strony, program sam pobierze paczkę.
+Pracujemy nad dodaniem Kaldrix do oficjalnych katalogów aplikacji AI. Już teraz możesz połączyć się według poniższych instrukcji.
 
-Na GitHubie szukaj plików o nazwach z tabeli w **Releases → Assets**. Zielony przycisk **Code → Download ZIP** pobiera kopię całego repozytorium.
+**Używasz ChatGPT lub Claude w przeglądarce? Wystarczy adres.** Plik `kaldrix-chatgpt.zip` jest dla Codexa. Jeśli korzystasz z polecenia instalacji, program sam pobierze wtyczkę.
+
+Jeśli pobierasz plik samodzielnie, użyj linku w tabeli. Zielony przycisk **Code → Download ZIP** pobiera cały kod projektu. Paczki nie zawierają danych Twojej firmy.
 
 | Narzędzie AI | Jak podłączyć | Paczka |
 | --- | --- | --- |
@@ -200,6 +258,8 @@ Na GitHubie szukaj plików o nazwach z tabeli w **Releases → Assets**. Zielony
 
 W [najnowszym wydaniu](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest) znajdziesz wszystkie pliki i listę sum kontrolnych `SHA256SUMS`. Aby sprawdzić pobrane paczki ZIP, umieść je obok tego pliku i wpisz `sha256sum -c SHA256SUMS --ignore-missing`.
 
+<a name="instalacja-w-chatgpt-i-codex"></a>
+
 ### ChatGPT (w przeglądarce)
 
 Według OpenAI pełna obsługa własnych serwerów MCP w przeglądarce jest dostępna w przestrzeniach ChatGPT Business, Enterprise i Edu. W Business połączenie dodaje administrator lub właściciel. W Enterprise i Edu administrator może też dać wybranym osobom dostęp do tej opcji. Jeśli Kaldrix jest już dostępny w Twojej przestrzeni, znajdź go w **Plugins** i połącz z własnym kontem Kaldrix.
@@ -209,6 +269,8 @@ Według OpenAI pełna obsługa własnych serwerów MCP w przeglądarce jest dost
 3. Zainstaluj i połącz wtyczkę. Gdy w przeglądarce otworzy się Kaldrix, [zaloguj się i wybierz firmę](#zaloguj-się-do-właściwej-firmy). W nowej rozmowie wpisz `@` i wybierz wtyczkę Kaldrix.
 
 Jeśli nie widzisz opcji dodania serwera, sprawdź swoje uprawnienia w przestrzeni ChatGPT. Dla starszego widoku OpenAI opisuje osobną ścieżkę w sekcji **Legacy custom app configuration**. [Pomoc OpenAI](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)
+
+<a name="codex-1"></a>
 
 ### Połączenie w Codex
 
@@ -233,6 +295,8 @@ claude plugin install kaldrixprod@kaldrix
 ```
 
 Otwórz nową sesję Claude Code, wpisz `/mcp` i wybierz serwer Kaldrix, aby się zalogować. Jeśli wolisz połączenie przez adres, wpisz `claude mcp add --transport http kaldrix https://api.kaldrix.pl/mcp` i zaloguj się tak samo przez `/mcp`. [Instrukcja wtyczek Claude Code](https://code.claude.com/docs/en/plugins/install) · [Instrukcja MCP w Claude Code](https://code.claude.com/docs/en/mcp)
+
+<a name="claudeai-claude-desktop-i-cowork"></a>
 
 ### Claude, Claude Desktop i Cowork
 
@@ -275,6 +339,10 @@ Zakładka **Na żywo** pokazuje bieżące działania, a **Historia** wcześniejs
 
 Asystent korzysta z dostępu, na który zezwolisz, w granicach Twoich aktualnych uprawnień w wybranej firmie. Dostępne narzędzia zależą również od włączonych funkcji i limitu użycia. Zmiany w danych firmy wymagają aktywnego abonamentu lub okresu próbnego. Wyłączenie połączeń AI w firmie blokuje jej połączonych asystentów.
 
+<a name="przykładowe-polecenia"></a>
+
+<a name="co-możesz-zrobić"></a>
+
 ## Wypróbuj na swoich projektach
 
 Zastąp `Dom przy Dębowej` nazwą projektu, do którego masz dostęp. Jeśli narzędzie AI pyta, którego połączenia użyć, wybierz wtyczkę lub konektor Kaldrix.
@@ -291,6 +359,10 @@ Zastąp `Dom przy Dębowej` nazwą projektu, do którego masz dostęp. Jeśli na
 Kaldrix odczytuje i zapisuje dane firmy przez swój serwer MCP. Dostawca Twojego narzędzia AI może przetwarzać dane otrzymane w odpowiedzi na Twoje polecenie według własnych zasad. Gdy zlecisz przesłanie dużego pliku, Kaldrix udostępnia jednorazowy adres do magazynu plików. Paczki nie zawierają haseł ani tokenów dostępu.
 
 [Pomoc](https://kaldrix.pl/integracje.html) · [Prywatność](https://kaldrix.pl/app-privacy.html) · [Warunki](https://kaldrix.pl/app-terms.html)
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/soft-yoo-kaldrix-mcp-plugins-xzklay)](https://m8ven.ai/mcp/soft-yoo-kaldrix-mcp-plugins-xzklay?s=readme)
+
+<a name="license"></a>
 
 ## License / Licencja
 
