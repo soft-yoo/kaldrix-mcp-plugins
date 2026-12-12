@@ -17,7 +17,8 @@ manual quantity. Read `kaldrix://estimation/quantity-rules` and use one exact co
   with `elementSubtypes: ["ROOF"]`. A roof edge against a higher wall (ground floor in front of the upper floor,
   garage at the house) is none of them — wall abutment flashing `SLAB` + `ROOF_WALL_FLASHING_LENGTH` + `MB` with
   `["ROOF"]`; the break between the steep and gentle planes of a mansard roof: `SLAB` + `ROOF_BREAK_LENGTH` + `MB`
-  with `["ROOF"]`; flat roof parapet coping `SLAB` + `ROOF_PARAPET_LENGTH` + `MB` and soffit lining under the eaves
+  with `["ROOF"]`; the top edge of a shed (single-slope) roof is not a ridge — top edge flashing `SLAB` +
+  `ROOF_TOP_EDGE_LENGTH` + `MB` with `["ROOF"]`; flat roof parapet coping `SLAB` + `ROOF_PARAPET_LENGTH` + `MB` and soffit lining under the eaves
   and gable overhang `SLAB` + `ROOF_SOFFIT_AREA` + `M2`, both with `["ROOF"]` (parapet walls are counted by the
   `WALL_*` rules);
 - layered build-ups (walls/slabs with `buildUpId`, see `list_build_ups`): plasterboard on timber-frame walls

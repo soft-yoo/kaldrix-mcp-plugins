@@ -54,7 +54,8 @@ background ("The estimate follows the model"); other estimates: `review_estimate
 `apply_estimate_model_changes` with the review's `modelVersion` as required `expectedModelVersion`.
 
 **SHELL** prices every shell construction system of the estimate building (footings or raft, ring beams,
-lintels, sills, plinth, stairs, railings, chimney, roof drainage). Each model quantity is priced once, by the
+lintels, sills, plinth, stairs, railings, chimney, roof drainage) and files roof window installation with flashing
+in the roof section, because the roofer fits roof windows with the covering. Each model quantity is priced once, by the
 review's `doubleCounted` rule: a whole-system service ("Więźba dachowa — całość (zamiast osobnych pozycji)") and
 per-member services counting the same timber ("Krokwie", "Murłata", "Jętki") are never added together — the
 per-member services win when together they cover the whole system, else the whole-system service is added
@@ -72,8 +73,8 @@ circuits by conduit spec with the installation allowance (protections, RCDs, jun
 underfloor loops), manual routes and risers — one position per service and trade section (electrical, water,
 drainage, heating, gas, ventilation). Riser connection points are priced through their risers.
 
-**FINISHING** prices the closed shell and finishing: window, door, garage door and roof window installation by
-opening style, internal sills, facade layers of external walls, suspended plasterboard ceilings and attic
+**FINISHING** prices the closed shell and finishing: window, door and garage door installation by opening style,
+roof windows not yet priced by SHELL, internal sills, facade layers of external walls, suspended plasterboard ceilings and attic
 slopes, plaster of room walls and ceilings, screeds and floor finishes, bathroom tiles and painting — one
 position per service and stage section. Nothing counts twice: room services measure only what build-up layers
 do not (`SPACE_WALL_PLASTER_AREA` without lined walls, `SPACE_CEILING_PLASTER_AREA` without suspended ceilings,
