@@ -22,7 +22,10 @@ manual quantity. Read `kaldrix://estimation/quantity-rules` and use one exact co
   `SLAB` + `ROOF_EAVE_COMB_LENGTH` + `MB`, both with `["ROOF"]`, are 0 until the roof option is switched on
   (`set_roof_accessories`) — never bind them to `ROOF_EAVE_LENGTH`, the drip edge already uses it; flat roof parapet coping `SLAB` + `ROOF_PARAPET_LENGTH` + `MB` and soffit lining under the eaves
   and gable overhang `SLAB` + `ROOF_SOFFIT_AREA` + `M2`, both with `["ROOF"]` (parapet walls are counted by the
-  `WALL_*` rules);
+  `WALL_*` rules); `ROOF_SOFFIT_AREA` is the PVC soffit (default finish) — a timber or metal soffit is `SLAB` +
+  `ROOF_SOFFIT_TIMBER_AREA` / `ROOF_SOFFIT_METAL_AREA` + `M2`; old covering removal `SLAB` + `ROOF_COVERING_REMOVAL_AREA`
+  + `M2`, chimney walkways and steps `SLAB` + `ROOF_CHIMNEY_WALKWAY_COUNT` / `ROOF_CHIMNEY_STEP_COUNT` + `PCS`, all with
+  `["ROOF"]` and 0 until the roof option is set (`set_roof_accessories`);
 - layered build-ups (walls/slabs with `buildUpId`, see `list_build_ups`): plasterboard on timber-frame walls
   `WALL` + `WALL_LAYER_AREA` + `M2` with `elementSubtypes: ["GYPSUM_BOARD"]`; timber wall frame per member role
   `WALL` + `WALL_FRAME_ROLE_VOLUME` + `M3` with `["STUD","BOTTOM_PLATE","TOP_PLATE","KING_STUD","TRIMMER","SILL","CRIPPLE"]`

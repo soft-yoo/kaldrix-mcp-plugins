@@ -126,13 +126,12 @@ Tool descriptions say what each tool does; this page says where inputs come from
 - Change a roof with `update_roof`, not `remove_roof` + `create_roof` (deletes its framing). `validate_project_geometry`
   reports a covering below its minimum pitch (BIM_ROOF_PITCH_BELOW_COVERING_MINIMUM). `roofAssemblyId`: `create_roof`,
   `update_roof` or `list_structures` (`roofAssemblies[].id`).
-- Choose the covering of a pitched roof with `set_roof_covering` (clay or concrete tile, metal sheet, standing seam,
-  trapezoidal sheet, shingle, natural slate; omit `coveringType` to restore the default). It also sets the covering of
-  that roof's framing (spacing left empty follows the covering) and the estimate prices each covering with its own
-  service. Shingle, standing seam and slate lie on full OSB decking without battens. A flat roof or slopes
-  with a roof build-up are refused: change the covering layer of the build-up instead.
-- Snow guards and an eaves comb are roof options, off on a new roof: switch them with `set_roof_accessories`
-  (send both `snowGuards` and `eaveComb`). The estimate then prices them on that roof's eaves; a flat roof refuses them.
+- Choose a pitched roof covering with `set_roof_covering` (omit `coveringType` for the default). It also sets the
+  framing's covering (empty spacing follows it); each covering has its own service. Shingle, standing seam and slate
+  lie on full OSB decking. A flat roof or slopes with a build-up are refused: change the build-up's covering layer.
+- Roof options (off on a new roof) go through `set_roof_accessories`: `snowGuards` and `eaveComb` (always sent; priced
+  on the eaves), optional `coveringRemoval` (strip the old covering), `soffitFinish` (`PVC`, `TIMBER`, `METAL`) and
+  `chimneyAccess` (one walkway per chimney, steps every 40 cm). Omitted = kept. A flat roof allows only removal.
 - Roof area for pricing (`SLAB_AREA` of roof slabs, the roof summary `area`) keeps openings up to 1 m² (roof windows,
   chimneys, hatches) and takes off larger ones; gutters follow the same eaves as `ROOF_EAVE_LENGTH`.
 - Site location: a point chosen by the user or returned by `find_land_parcel` / `get_land_parcel_at`; never infer
