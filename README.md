@@ -143,7 +143,7 @@ For a manual download, use a link in the table. The green **Code → Download ZI
 | AI tool | How to connect | Package |
 | --- | --- | --- |
 | ChatGPT in a browser | [Add a custom MCP server](#chatgpt-web) | Optional on the web [kaldrix-chatgpt.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-chatgpt.zip) |
-| Codex | [Connect from Codex](#codex) | Optional instructions in [kaldrix-chatgpt.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-chatgpt.zip) |
+| Codex | [Install from the terminal](#codex) | Kaldrix plugin and MCP connection |
 | Claude Code | [Install the plugin](#claude-code) | [kaldrix-claude.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-claude.zip) |
 | Claude, Claude Desktop and Cowork | [Add a custom connector](#claude-claude-desktop-and-cowork) | Optional on the web [kaldrix-claude.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-claude.zip) |
 | Gemini CLI | [Install the extension](#gemini-cli) | [kaldrix-gemini.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-gemini.zip) |
@@ -165,7 +165,17 @@ If the option to add a server is missing, check your workspace permissions. Work
 
 ### Codex
 
-In the terminal, run these commands to add the server and open sign-in in your browser. If the first command already completed OAuth, you can skip the second.
+Install [Codex CLI](https://developers.openai.com/codex/cli/) and run `codex login` to sign in. To get the Kaldrix instructions, run these commands in your terminal, one at a time. You don’t need to download a ZIP.
+
+```sh
+codex plugin marketplace add soft-yoo/kaldrix-mcp-plugins
+codex plugin add kaldrixprod@kaldrix
+codex plugin list
+```
+
+If the name `kaldrix` is already in use, run `codex plugin marketplace list --json`. Continue only if the source is `https://github.com/soft-yoo/kaldrix-mcp-plugins.git`. If this marketplace is missing the plugin, [refresh it](#how-to-update).
+
+**Connect your company.** Run `codex mcp list`. If Kaldrix is missing, add the server with the first command. If you haven’t approved access yet, run the second. In your browser, select the same Kaldrix account and company you use in the app.
 
 ```sh
 codex mcp add kaldrix --url https://api.kaldrix.pl/mcp
@@ -173,8 +183,6 @@ codex mcp login kaldrix
 ```
 
 Open a new Codex session and enter `/mcp` to check the connection. If you use the desktop app on the same Codex host, you can set it up under **Settings → MCP servers → Add server** with **Streamable HTTP**, then save, restart and choose **Authenticate** if prompted. [Codex MCP documentation](https://developers.openai.com/codex/mcp)
-
-If you want the bundled Kaldrix instructions, extract `kaldrix-chatgpt.zip` and add the extracted plugin to a local Codex marketplace. Follow OpenAI’s plugin setup instructions, then install Kaldrix from that marketplace and sign in when prompted. [OpenAI plugin setup](https://developers.openai.com/plugins/build/plugins)
 
 <a name="claude"></a>
 
@@ -219,6 +227,7 @@ If your assistant is missing a new feature, check how you connected. Installing 
 
 | How you connected | What to do |
 | --- | --- |
+| [Codex CLI plugin](#codex) | Run `codex plugin marketplace upgrade kaldrix`, then `codex plugin add kaldrixprod@kaldrix`. Check the version with `codex plugin list` and open a new session. |
 | By server address | No ZIP to replace. Refresh the tools in your AI app if needed. In a shared ChatGPT workspace, [ask an admin to review and publish tool changes](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt). |
 | [Claude Code plugin](https://code.claude.com/docs/en/discover-plugins) | If automatic updates are off, run `claude plugin marketplace update kaldrix`, then `claude plugin update kaldrixprod@kaldrix`. Start a new session. |
 | [Gemini CLI extension](https://geminicli.com/docs/extensions/reference/) | Run `gemini extensions update kaldrixprod` and restart Gemini CLI. |
@@ -393,7 +402,7 @@ Jeśli pobierasz plik samodzielnie, użyj linku w tabeli. Zielony przycisk **Cod
 | Narzędzie AI | Jak podłączyć | Paczka |
 | --- | --- | --- |
 | ChatGPT w przeglądarce | [Dodaj własny serwer MCP](#chatgpt-w-przeglądarce) | W przeglądarce opcjonalnie [kaldrix-chatgpt.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-chatgpt.zip) |
-| Codex | [Podłącz w Codex](#połączenie-w-codex) | Opcjonalne instrukcje w [kaldrix-chatgpt.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-chatgpt.zip) |
+| Codex | [Zainstaluj w terminalu](#połączenie-w-codex) | Wtyczka Kaldrix i połączenie z MCP |
 | Claude Code | [Zainstaluj wtyczkę](#instalacja-w-claude-code) | [kaldrix-claude.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-claude.zip) |
 | Claude, Claude Desktop i Cowork | [Dodaj własny konektor](#claude-claude-desktop-i-cowork) | W przeglądarce opcjonalnie [kaldrix-claude.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-claude.zip) |
 | Gemini CLI | [Zainstaluj rozszerzenie](#instalacja-w-gemini-cli) | [kaldrix-gemini.zip](https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/latest/download/kaldrix-gemini.zip) |
@@ -417,7 +426,17 @@ Jeśli nie widzisz opcji dodania serwera, sprawdź swoje uprawnienia w przestrze
 
 ### Połączenie w Codex
 
-Wpisz poniższe polecenia w terminalu, aby dodać serwer i otworzyć logowanie w przeglądarce. Jeżeli logowanie przez OAuth odbyło się już przy dodawaniu serwera, pomiń drugie polecenie.
+Zainstaluj [Codex CLI](https://developers.openai.com/codex/cli/) i zaloguj się poleceniem `codex login`. Aby dodać instrukcje pracy z Kaldrix, uruchom w terminalu kolejno trzy polecenia. Nie musisz pobierać ZIP-a.
+
+```sh
+codex plugin marketplace add soft-yoo/kaldrix-mcp-plugins
+codex plugin add kaldrixprod@kaldrix
+codex plugin list
+```
+
+Jeśli nazwa `kaldrix` jest już zajęta, wpisz `codex plugin marketplace list --json`. Kontynuuj tylko wtedy, gdy źródłem jest `https://github.com/soft-yoo/kaldrix-mcp-plugins.git`. Jeśli nie widzisz wtyczki, [odśwież katalog](#jak-zaktualizować-połączenie).
+
+**Połącz firmę.** Wpisz `codex mcp list`. Jeśli nie widzisz Kaldrix, dodaj serwer pierwszym poleceniem. Jeśli nadal brakuje zgody na dostęp, uruchom drugie. W przeglądarce wybierz to samo konto Kaldrix i tę samą firmę co w aplikacji.
 
 ```sh
 codex mcp add kaldrix --url https://api.kaldrix.pl/mcp
@@ -425,8 +444,6 @@ codex mcp login kaldrix
 ```
 
 Otwórz nową sesję Codex i wpisz `/mcp`, aby sprawdzić połączenie. Jeśli korzystasz z aplikacji komputerowej na tym samym komputerze, możesz dodać serwer w **Settings → MCP servers → Add server**. Wybierz **Streamable HTTP**, zapisz, uruchom aplikację ponownie i wybierz **Authenticate**, gdy pojawi się prośba o logowanie. [Instrukcja MCP w Codex](https://developers.openai.com/codex/mcp)
-
-Jeśli chcesz używać gotowych instrukcji pracy z Kaldrix, rozpakuj `kaldrix-chatgpt.zip` i dodaj rozpakowaną wtyczkę do lokalnego katalogu wtyczek Codex według instrukcji OpenAI. Zainstaluj Kaldrix z tego katalogu i zaloguj się, gdy narzędzie o to poprosi. [Instrukcja wtyczek OpenAI](https://developers.openai.com/plugins/build/plugins)
 
 ### Instalacja w Claude Code
 
@@ -467,6 +484,7 @@ Jeśli w narzędziu AI brakuje nowej funkcji, sprawdź sposób połączenia. Zai
 
 | Jak łączysz się z Kaldrix | Co zrobić |
 | --- | --- |
+| [Wtyczka Codex CLI](#połączenie-w-codex) | Wpisz `codex plugin marketplace upgrade kaldrix`, a potem `codex plugin add kaldrixprod@kaldrix`. Sprawdź wersję przez `codex plugin list` i otwórz nową sesję. |
 | Przez adres serwera | Nie pobierasz nowego ZIP-a. W razie potrzeby odśwież listę narzędzi. W firmowej przestrzeni ChatGPT [poproś administratora o sprawdzenie i udostępnienie zmian](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt). |
 | [Wtyczka Claude Code](https://code.claude.com/docs/en/discover-plugins) | Jeśli automatyczne aktualizacje są wyłączone, wpisz `claude plugin marketplace update kaldrix`, potem `claude plugin update kaldrixprod@kaldrix`. Uruchom nową sesję. |
 | [Rozszerzenie Gemini CLI](https://geminicli.com/docs/extensions/reference/) | Wpisz `gemini extensions update kaldrixprod` i ponownie uruchom Gemini CLI. |

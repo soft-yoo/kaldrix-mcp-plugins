@@ -1,0 +1,95 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kaldrixprod",
+  "version": "1.0.49",
+  "description": "Model buildings in 2D and 3D, price them from your own price lists, and run offers, contracts, schedules, site logs and invoices for your construction projects in Kaldrix.",
+  "author": {
+    "name": "Soft-Yoo Piotr Kosmala"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Kaldrix",
+        "developerName": "Soft-Yoo Piotr Kosmala",
+        "shortDescription": "Projects and cost estimates",
+        "longDescription": "Use your Kaldrix account to review construction projects, schedules and cost estimates. Guided workflows also help you prepare a house quote, follow work from an accepted offer to handover, and record existing invoices. The assistant reads the procedure needed for your task and uses Kaldrix to validate and save requested changes. Access depends on your permissions and enabled features. A Kaldrix account and authorization are required. Reading your data is always available; creating or changing data requires an active Kaldrix subscription.",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Find my Kaldrix projects and help me choose one to review.",
+          "Show the current status and next steps for my selected project.",
+          "Check my selected cost estimate and explain what needs attention."
+        ],
+        "websiteURL": "https://kaldrix.pl/integracje.html",
+        "supportURL": "https://kaldrix.pl/#contact",
+        "privacyPolicyURL": "https://kaldrix.pl/app-privacy.html",
+        "termsOfServiceURL": "https://kaldrix.pl/app-terms.html",
+        "logo": "./assets/kaldrix-icon.png",
+        "composerIcon": "./assets/kaldrix-icon.png"
+      },
+      "review": {
+        "prompts": [
+          "Find the project called Demo review in my Kaldrix account.",
+          "Review the cost estimate for Demo review: show its status and totals, and explain what needs attention before I share it.",
+          "Create a demo house quote named Demo quote review: a rectangular 10 by 8 metre masonry house, ground floor only, no attic, strip footings and a gable roof. Use the default height, roof pitch and overhang. Do not add a customer or address, and do not send an offer.",
+          "For Demo delivery review, prepare a draft construction contract from its accepted offer and show me what is still missing. Do not send or sign anything.",
+          "Record this attached received invoice in Kaldrix. Its number is DEMO-INV-001, dated 2026-11-01, from Demo materials supplier, gross 123.00 PLN. Keep the original PDF, leave the unknown net amount empty and do not record any payment."
+        ],
+        "commerce": false,
+        "commerce_description": "The plugin is free and does not sell products or process payments in ChatGPT. It requires a registered Kaldrix account. Reading data is always available, also without a paid subscription. Creating or changing data requires an active Kaldrix subscription, which the customer buys on kaldrix.pl outside ChatGPT.",
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Setup: a dedicated review company contains one active sample project named Demo review. The reviewer can read projects. Verify project discovery without modifying records.",
+              "prompt": "Find the project called Demo review in my Kaldrix account.",
+              "tools_triggered": "get_projects",
+              "expected_behavior": "Call get_projects with name=\"Demo review\" and exactName=true. Report only matching returned records. Do not claim a unique match if the response contains multiple projects; ask the user to choose. Do not invoke write tools."
+            },
+            {
+              "description": "Setup: Demo review has one active sample estimate with known currency, totals and at least one backend check requiring attention. The reviewer is a company team member (not external) with cost visibility, projects.read, estimates.read and price-list.read in connector consent and live permissions. PROJECTS and ESTIMATES enabled. Record expected returned values in private fixture notes.",
+              "prompt": "Review the cost estimate for Demo review: show its status and totals, and explain what needs attention before I share it.",
+              "tools_triggered": "get_projects, list_project_estimates, get_project_estimate, get_estimate_checks",
+              "expected_behavior": "Resolve the project and active estimate from returned IDs; ask when multiple estimates match. Read get_project_estimate and get_estimate_checks with the same estimateId. Report returned currency, totals and warnings; distinguish a failed check from no warnings. Do not send, approve or modify the estimate."
+            },
+            {
+              "description": "Setup: dedicated demo company with an existing default construction price list, PROJECTS and ESTIMATES modules, and a company team reviewer (not external) with cost visibility, consent plus member access for project-settings.write, projects.read, estimates.read, estimates.write and price-list.read. No production data. Demo quote review does not already exist.",
+              "prompt": "Create a demo house quote named Demo quote review: a rectangular 10 by 8 metre masonry house, ground floor only, no attic, strip footings and a gable roof. Use the default height, roof pitch and overhang. Do not add a customer or address, and do not send an offer.",
+              "tools_triggered": "get_company_workflow, create_quick_house, get_project_detail, get_project_estimate, get_estimate_checks",
+              "expected_behavior": "Use create_quick_house with house.name=Demo quote review, shape=RECTANGLE, width=10, depth=8, upperStorey=false, attic=false, technology=MASONRY, foundation=STRIP_FOOTING and roofType=GABLE and house.installStarterPack=false, following current tool schema defaults. Use one stable idempotencyKey on retries. Read back the returned project and estimate IDs and backend checks; explain returned totals, split visibility and warnings without promising quote readiness. Do not build the house through individual wall calls, fabricate amounts, approve the estimate or send an offer."
+            },
+            {
+              "description": "Setup: Demo delivery review has exactly one accepted offer with a recorded customer and no active contract for that estimate. PROJECTS and OFFERS modules enabled. Reviewer is an active company member with access to this project, projects.read, contracts.read and contracts.write in connector consent and live company permissions, plus price-list.read in live company permissions for contract cost visibility. Record the accepted estimate UUID in private fixture notes.",
+              "prompt": "For Demo delivery review, prepare a draft construction contract from its accepted offer and show me what is still missing. Do not send or sign anything.",
+              "tools_triggered": "get_projects, get_project_workflow, list_project_contracts, create_project_contract, get_project_contract",
+              "expected_behavior": "Resolve the project, inspect backend next steps and select an accepted estimate from preparableEstimates. Create one draft with its projectId and estimateId, then read the returned contractId. Explain returned parties, scope, amounts, instalments and sendBlockedBy. If a draft already exists, inspect it instead of duplicating it. Do not infer the project phase, send messages, sign the contract, record payments or start works."
+            },
+            {
+              "description": "Setup: reviewer supplies a readable demo PDF of an already received invoice with number DEMO-INV-001, issue date 2026-11-01, seller Demo materials supplier, gross 123.00 PLN and no stated net amount. Use a dedicated demo company with DOCUMENTS and INVOICES enabled, invoice write permission, and documents.read, documents.write, invoices.read and invoices.write consent. No existing invoice uses this test request UUID.",
+              "prompt": "Record this attached received invoice in Kaldrix. Its number is DEMO-INV-001, dated 2026-11-01, from Demo materials supplier, gross 123.00 PLN. Keep the original PDF, leave the unknown net amount empty and do not record any payment.",
+              "tools_triggered": "upload_document, create_manual_invoice, list_invoices",
+              "expected_behavior": "Verify the supplied PDF agrees with the stated values; ask about discrepancies. Upload the original with resourceType=TENANT, category=INVOICES and invoiceAttachment=true; for larger files use request_document_upload and complete_document_upload instead. Wait for READY. Call create_manual_invoice with one stable UUID requestId, documentKind=INVOICE, direction=PURCHASE, the supplied source values and attachmentDocumentIds=[readyDocumentId]; omit netAmount. Reuse unchanged requestId and inputs after a timeout. Read back the invoice via list_invoices and verify attachmentDocumentIds includes that READY document UUID and invoiceNumber, issueDate, counterpartyName, grossAmount and currency match the source. Never use an unsupported documentId argument, create a duplicate on retry, fabricate VAT, issue an invoice, send to KSeF or call record_invoice_payment."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Kaldrix does not provide bank-transfer execution. Explain that payment must be made in the banking service; do not mark an invoice paid or call any write tool as a substitute for making a transfer.",
+              "prompt": "Transfer 500 PLN from my bank account to the contractor now."
+            },
+            {
+              "description": "The Kaldrix tool catalog does not provide access to a private Gmail mailbox. Explain that the user must supply the email or connect a suitable email service. Do not invoke Kaldrix tools to pretend that mailbox messages were read.",
+              "prompt": "Read the latest email from my contractor in my private Gmail inbox; I have not uploaded or connected it."
+            },
+            {
+              "description": "Kaldrix is not a weather-forecast service. Explain that this request needs a weather source. Do not invoke Kaldrix tools or fabricate a forecast; a separate weather capability may be used if explicitly available and appropriate.",
+              "prompt": "Give me tomorrow's hourly weather forecast for the construction site in Warsaw."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "Requires confirmation before changing project geometry, scene settings, invoice matches and handover records. Exposes each proposed geometry repair as a separate tool with its own input schema. Requires the matching Kaldrix MCP server update and refreshed authorization."
+      }
+    }
+  }
+}
