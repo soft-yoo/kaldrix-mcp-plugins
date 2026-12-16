@@ -100,5 +100,5 @@ services ("Krokwie — drewno C24", "Murłata"). Separate finding: no effect on 
 `apply_estimate_model_changes`. Show positions, `overlapQuantity`, `overlapNet`, `sharedResources` and follow
 `suggestedAction`: `REMOVE_ONE` — remove `coveringServiceOccurrenceId` or the others with
 `remove_estimate_position` (user's approval); `NARROW_FILTER` — narrow `elementSubtypes` of one service
-(`update_service_recipe`) or drop a scope (`replace_estimate_position`). Both intended:
+(`update_service_recipe`) or drop a scope (`replace_estimate_position`). After the user confirms both rows are intentional, use
 `set_estimate_double_count_accepted` (`accepted=true`; `false` restores the warning).

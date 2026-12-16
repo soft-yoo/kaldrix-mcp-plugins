@@ -6,6 +6,8 @@ App-only (not in MCP): creating workspaces; creating, inviting or deleting user 
 
 ## Core Rules
 
+For `openWorldHint=true`, identify the recipient, data and delivery method before acting, including public register lookups and optional publication. Use the user's approval for that exact scope. Only send `confirm` when the schema declares it. The Data sharing and notifications section of the workflow covers links, reports and messages.
+
 1. Respect the session tenant/auth context. The person picks one eligible company on the consent screen; switching companies in the app does not move a connection — reconnect to choose another. You act as that person: scopes are their own company permissions (access template, narrowed on consent), never more. The fixed "No access" template blocks every site, including earlier assignments and shares; leftover baseline scopes grant no site access. On `MISSING_SCOPE`, `FORBIDDEN` or `*_PERMISSION_REQUIRED` do not retry or work around it: name the missing area; a team manager can change the template, or the user can reconnect and approve a scope they already have in the app.
 2. Call `describe_kaldrix_mcp` unless the canonical startup workflow is loaded.
 3. Take domains and exact tool names from the runtime tool list and, with resource support, `kaldrix://mcp/service-catalog`. Never invent tools, IDs or input fields; unknown (also nested) fields are rejected — fix the input against the current schema.

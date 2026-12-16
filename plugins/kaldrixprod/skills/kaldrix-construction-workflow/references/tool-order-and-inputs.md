@@ -19,7 +19,7 @@ Where inputs come from and which tool comes next; model and estimate details are
 
 ## Investor portal
 
-- INVESTOR_PORTAL_LINK_ACTIVE on `create_investor_portal_link`: first `revoke_investor_portal_link` (softer than `delete_investor_portal_link`). `recipientKey` from `get_investor_portal`.
+- INVESTOR_PORTAL_LINK_ACTIVE on `create_investor_portal_link`: ask before revoking the client's working link with `revoke_investor_portal_link`. Creating a replacement is a separate action. `recipientKey` from `get_investor_portal`.
 - `reply_investor_site_message`: `subjectId` and `recipientKey` from `list_investor_site_messages` or `get_investor_portal`.
 
 ## Realization, acceptance and warranty

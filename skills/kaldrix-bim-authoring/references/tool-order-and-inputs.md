@@ -135,7 +135,8 @@ Tool descriptions say what each tool does; this page says where inputs come from
 - Roof area for pricing (`SLAB_AREA` of roof slabs, the roof summary `area`) keeps openings up to 1 m² (roof windows,
   chimneys, hatches) and takes off larger ones; gutters follow the same eaves as `ROOF_EAVE_LENGTH`.
 - Site location: a point chosen by the user or returned by `find_land_parcel` / `get_land_parcel_at`; never infer
-  coordinates from an incomplete address. After `set_project_location` read `get_project_detail`, then
-  `get_land_parcel_at` for the saved point. Parcel boundaries are degrees; never send them to outline tools (metres).
+  coordinates from an incomplete address. Read `get_project_detail` after `set_project_location`.
+  Use `get_land_parcel_at` for the saved point only if the user authorized that registry lookup.
+  Parcel boundaries use degrees. Never send them to outline tools that expect metres.
   A building site from `list_map_features`: `targetId` is its project; continue with `get_project_detail`.
 - Renovation survey: room ids from `list_survey_rooms`.

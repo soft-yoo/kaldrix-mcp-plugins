@@ -23,6 +23,8 @@ need all of them. Input sources and the next tool: [tool order and inputs](refer
   supported change workflow. An editable draft takes model quantity changes by itself after each model
   change; read [the estimate follows the model](references/service-flow-30-estimate-follows-the-model.md)
   before applying model changes yourself.
+- Review [data sharing](../kaldrix-construction-workflow/references/data-sharing.md) before publishing an offer or replying to a client. Verify the recipient, prices and email delivery choice.
+- Confirm the settlement plan with the user before `set_primary_project_estimate`. Show the overlapping rows and ask before `set_estimate_double_count_accepted` changes their warning. Neither tool takes a `confirm` argument.
 - Sending an offer, approving it or recording a payment requires the user's actual decision and any
   confirmation declared by the tool. A request to review does not authorize a write.
 - Replacing saved estimate settings, rows, scopes, prices, recipe composition or generated PDFs also

@@ -9,13 +9,13 @@
       "name": "kaldrixprod",
       "displayName": "Kaldrix",
       "description": "Model buildings in 2D and 3D, price them from your own price lists, and run offers, contracts, schedules, site logs and invoices for your construction projects in Kaldrix.",
-      "version": "1.0.49",
+      "version": "1.0.50",
       "homepage": "https://kaldrix.pl/integracje.html",
       "license": "MIT",
       "source": {
         "source": "archive",
-        "url": "https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/download/v1.0.49/kaldrix-claude.zip",
-        "sha256": "846dbb1032611dc7f038ded9b993a81e1d2eb552607157ccd9dc91be3bea615a"
+        "url": "https://github.com/soft-yoo/kaldrix-mcp-plugins/releases/download/v1.0.50/kaldrix-claude.zip",
+        "sha256": "eaf7b103ead19f9fd779b684038337a529ff942d0200e68b593ad92dc1691c40"
       }
     }
   ]

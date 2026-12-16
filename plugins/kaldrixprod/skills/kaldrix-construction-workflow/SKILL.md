@@ -27,6 +27,7 @@ Pick one row and read only its files; open another reference when the task reach
 | Find the appropriate domain or canonical server guide | [Domain routing](references/domain-routing.md) |
 | Understand missing tools or a denied operation | [Missing tools](references/missing-tools.md); if relevant [permissions](references/permissions.md) |
 | Save a version before a large change, or go back after a mistake | [Project versions](../kaldrix-bim-authoring/references/house-building-workflow-09-project-versions-save-preview-restore.md) |
+| Look up public records, share links or site entries, send documents or schedule client emails | [Data sharing and notifications](references/data-sharing.md) |
 | Resolve a retry, conflict or uncertainty about a write | [Execution safety](references/execution-safety.md) |
 | Plan discovery or avoid oversized responses | [Startup and discovery](references/startup-and-discovery.md), [response size](references/response-size.md) |
 | Find where an input comes from or which tool comes next | [Tool order and inputs](references/tool-order-and-inputs.md); model/estimate details on the same-named page of the matching skill |
@@ -34,6 +35,8 @@ Pick one row and read only its files; open another reference when the task reach
 The delivery or private investor section means `project-delivery.md`. `compatibility-agent-prompt.md` and `overview.md` serve legacy server resources; skip them for a normal task.
 
 ## Execute the requested scope
+
+For `openWorldHint=true`, check [who can receive which data](references/data-sharing.md) and obtain approval for the specific disclosure, even on a read. Use only arguments in the current schema. A sharing hint alone does not require a `confirm` argument.
 
 1. Resolve real project, building, floor, estimate and document IDs from current tool results; ask when names are ambiguous.
 2. Read state and the backend workflow before planning a mutation; for a preview, inspect its result and follow the exact contract for the reviewed proposal.

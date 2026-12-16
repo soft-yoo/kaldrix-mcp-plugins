@@ -2,7 +2,7 @@
 
 Most common request: "prepare a quote for a house for my client". Start from `create_quick_house`, not from drawing walls.
 
-1. Client: `list_customers`; if new, `lookup_company_by_nip` (company) or ask for details, then `create_customer`.
+1. Find the client with `list_customers`. For a new company, get approval to look up its tax ID in the VAT register and CEIDG with `lookup_company_by_nip`, or ask for the details. Verify them before `create_customer`.
 2. Price list: `get_company_workflow` tells whether one with services exists. If not: `list_demo_price_lists` + `copy_price_list` with `source=DEMO`, or `install_construction_starter_pack` on the default list (`list_price_lists`).
 3. `create_quick_house` (shape, dimensions, storeys, attic, technology, foundation, roof; `customerId`, address) creates the project and the primary estimate on the default price list, priced from the model (shell, finishing, installations).
 4. Requested plan changes: `get_floor_detail`, `create_partition` and `label_room` (rooms); `add_openings_by_intent` (windows, doors); `create_roof` / `update_roof` (pitch, type, overhang — framing follows) / `remove_roof`; `set_floor_roof_space` (attic); `set_building_outline` (outline or width + depth). `render_floor_svg` shows the plan; `validate_project_geometry` checks it.

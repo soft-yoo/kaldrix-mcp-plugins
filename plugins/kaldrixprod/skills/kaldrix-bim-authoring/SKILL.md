@@ -11,7 +11,8 @@ quantities. This skill explains the workflow; it never grants access or replaces
 
 ## Confirmation and scopes
 
-Review changes with the user before setting `confirm=true`.
+Review changes with the user before setting `confirm=true`. Ask before `approve_project_design` locks model editing or `reopen_project_design` re-enables it. Neither takes a `confirm` argument.
+For parcel lookups or 3D links, check [data sharing](../kaldrix-construction-workflow/references/data-sharing.md) first. Explain the audience, selected layers and any permission to copy hidden layers.
 
 - `projects.write` + `projects.delete` + confirmation, also on a first save: `set_floor_outline`, `label_room`,
   `assign_build_up`, `update_framing_member`, `update_installation_point`, `transform_structural_members`,
