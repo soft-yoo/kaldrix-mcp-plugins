@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "kaldrixprod",
-  "version": "1.0.50",
+  "version": "1.0.51",
   "description": "Model buildings in 2D and 3D, price them from your own price lists, and run offers, contracts, schedules, site logs and invoices for your construction projects in Kaldrix.",
   "author": {
     "name": "Soft-Yoo Piotr Kosmala"

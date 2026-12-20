@@ -39,14 +39,16 @@ manual quantity. Read `kaldrix://estimation/quantity-rules` and use one exact co
   `["TIMBER_BOARDS"]`; Teriva `["BEAM_AND_BLOCK"]`; RC floor concrete `SLAB` + `SLAB_LAYER_VOLUME` + `M3` with
   `["REINFORCED_CONCRETE"]`; roof membrane `SLAB` + `SLAB_LAYER_AREA` + `M2` with `["ROOF", "ROOF_MEMBRANE"]`.
   These rules need at least one `LayerMaterial` in `elementSubtypes` (WallType/SlabType names may be added to
-  narrow the elements); other rules reject LayerMaterial names. Area = single-face net wall area (openings
+  narrow the elements). For walls and slabs, other rules reject LayerMaterial names. Area = single-face net wall area (openings
   subtracted) or net slab area per matching layer; elements without a build-up or such a layer give 0;
 - excavation not represented in BIM: omit `defaultElementType`, then use `MANUAL` + `M3`.
 
 `elementSubtypes` narrows scopes to subtypes of `defaultElementType`: `WallType` for walls (`EXTERNAL` =
 external walls), `SlabType` for slabs, `OpeningType` for openings, `InstallationType` for installations (e.g.
-`CABLE`), `InstallationPointKind` for installation points (e.g. `SOCKET`), `StructuralMemberRole` for
-structural members (e.g. `RING_BEAM`), `FramingSystemKind` for framing systems (e.g. `CEILING_GK_SINGLE`).
+`CABLE`), `InstallationPointKind` for installation points (e.g. `SOCKET`), `FramingSystemKind` for framing
+systems (e.g. `CEILING_GK_SINGLE`). Stored structural members accept `StructuralMemberRole`, `StructuralMaterial`
+or both. A member must match one value in each supplied group. For example, `["BEAM","POST","REINFORCED_CONCRETE"]`
+selects reinforced concrete beams and posts. A role without a material includes every material.
 Points, members, framing systems and their `FRAMING_*` bill of materials:
 `kaldrix://projects/structures-and-installations`. Walls and slabs also accept `LayerMaterial` names (e.g.
 `GYPSUM_BOARD`, `MINERAL_WOOL`) only with the `WALL_LAYER_*` / `SLAB_LAYER_*` rules, where they pick the

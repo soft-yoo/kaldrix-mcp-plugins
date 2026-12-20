@@ -23,7 +23,9 @@
      `FRAMING_MEMBER_COUNT` (`PCS`), `FRAMING_TIMBER_VOLUME` (`M3`), `elementSubtypes` = FramingSystemKind names (e.g.
      `["CEILING_GK_SINGLE","CEILING_GK_DOUBLE"]`);
    - members: `STRUCTURAL_MEMBER` + `STRUCTURAL_MEMBER_LENGTH` (`MB`) / `STRUCTURAL_MEMBER_VOLUME` (`M3`) /
-     `STRUCTURAL_MEMBER_COUNT` (`PCS`), `elementSubtypes` = StructuralMemberRole names (e.g. `["RING_BEAM"]`).
+     `STRUCTURAL_MEMBER_COUNT` (`PCS`). Filter `elementSubtypes` by role, material or both. For example,
+     `["BEAM","POST","REINFORCED_CONCRETE"]` includes only reinforced concrete beams and posts. A role alone
+     includes every material. Check the steel rate with `get_project_reinforcement` before pricing.
 3. Find a service with `list_service_recipes` or create one with `create_service_recipe`.
    `install_construction_starter_pack` adds ready services to a price list (idempotent, existing prices untouched),
    e.g. "Montaż gniazda 2P+Z", "Sufit GK — montaż z płytami", "Profil CD60", "Krokwie — drewno C24" and build-up layer

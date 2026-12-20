@@ -40,3 +40,20 @@ removed by the backend from building technology and geometry — never create th
 8. `validate_project_geometry` — `CONSTRUCTION_*` warnings (e.g. `CONSTRUCTION_STOREYS_WITHOUT_STAIRS`).
 9. Estimate: `install_construction_starter_pack`, services with a part role (`CONSTRUCTION_*` rules), then
    `review_estimate_against_model` → `uncoveredShellSystems` = shell systems without a position.
+
+### Estimate reinforcing steel
+
+1. Read `get_project_reinforcement` with `projectId` (`projects.read`). The project defaults cover `EXTERNAL_WALL`,
+   `LOAD_BEARING_WALL`, `PARTITION_WALL`, `BASEMENT_WALL`, `BEAM`, `POST`, `SLAB` and `RAFT`. These rates estimate
+   steel quantities in kg/m³ of reinforced concrete. Bar sizes and spacing require a structural design.
+2. For one reinforced concrete wall, beam or post, include `elementId` on both read and write. Use the `wallId`
+   from `get_floor_detail` or `memberId` from `list_structures`. Match the returned `reinforcementRate.target`.
+   Check the effective `ratio`, its `source` (`SYSTEM`, `PROJECT` or `ELEMENT`) and `inheritedRatio`, the value after
+   a reset. If an element is missing or ineligible, check its ID and material. Never retry by dropping its ID.
+3. Use `set_project_reinforcement` (`projects.write`) with the reviewed `modelVersion` as `expectedModelVersion`.
+   Set one `target` at a time. Send either `ratio` from 0 to 300 or `reset=true`. Zero explicitly estimates no steel.
+   For example, to change the project beam rate, send `target: "BEAM"` and the agreed `ratio`, omitting `elementId`.
+   Check the returned rates and version. If the model changed, read and review it again before writing.
+4. Project changes preserve local overrides. To restore inheritance on a building's slabs, use
+   `set_building_construction` with `slabReinforcementRatioAuto=true` after user confirmation. For its raft, use
+   `update_foundation` with `automatic: ["RAFT_REINFORCEMENT_RATIO"]`.

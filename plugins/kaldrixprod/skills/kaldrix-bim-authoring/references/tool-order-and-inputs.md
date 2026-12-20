@@ -70,12 +70,11 @@ Tool descriptions say what each tool does; this page says where inputs come from
   `get_wall_frame` / `get_slab_frame`. Templates: `list_build_ups` `includeTemplates=true` or
   `kaldrix://projects/build-up-templates`. Openings via `add_openings_by_intent`; the wall frame follows. Joist section,
   spacing, direction: `create_framing_system` for the floor or a room.
-- Construction systems: show stairs/chimney results of `preview_construction_system` → `create_construction_system`
-  with its `modelVersion`. Managed kinds (footings, ring beams, lintels): `update_construction_system`; `systemId`
-  from `list_construction_systems`.
-- Foundations: wall ids and footing bands from `get_foundation` (or `add_foundation_wall` result); lowest-storey wall
-  ids from `get_floor_detail`. Floor validation reports `FOUNDATION_OUTSIDE_WALLS`. Ground floor build-up templates:
-  `list_build_ups`.
+- Show stairs/chimney `preview_construction_system` → `create_construction_system` with its `modelVersion`.
+  Managed systems: `list_construction_systems` → `update_construction_system` by `systemId`.
+- Steel: `get_project_reinforcement` → `set_project_reinforcement`. Omit `elementId` only for project defaults.
+- Foundation walls and bands: `get_foundation` or `add_foundation_wall`. Lowest walls: `get_floor_detail`.
+  Check `FOUNDATION_OUTSIDE_WALLS`. Ground floor templates: `list_build_ups`.
 
 ## Installations
 
